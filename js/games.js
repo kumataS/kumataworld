@@ -1131,6 +1131,7 @@ window.KUMATA_GAMES = [
       "ブロックを つかむと 時間が 止まり、矢印で 移動・回転。手を はなすと 本物の 積み木のように 重力で 落ちて 止まるよ。箱の ふちから はみ出したら NG!\n" +
       "四角・三角・六角・円筒の 箱に、三角柱・円柱・球・円錐・コップや リングの 空洞も 使って 収納率アップ。収納率で ★3つ。初級〜最上級 全24ステージ。",
     emoji: "📦", color: "#3f8fe0",
+    apk: APK_RELEASE + "Katazuke.apk",
     screenshots: ["ss1b.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg"],
     controls: {
       pc: [
