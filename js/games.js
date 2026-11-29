@@ -1061,6 +1061,7 @@ window.KUMATA_GAMES = [
       "向きが 合った 破片を 器の 欠けた 場所へ 持っていき、緑に 光ったら くっつく。さいごは 金つぎで キラキラに しあげ! 初級(茶わん)・中級(花びん)・上級(つぼ) 全30品。",
     emoji: "🏺", color: "#c8962a",
     apk: APK_RELEASE + "KumataShuri.apk",
+    youtube: "https://youtube.com/shorts/CNSp709Na6c",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg", "ss7.jpg"],
     controls: {
       pc: [
