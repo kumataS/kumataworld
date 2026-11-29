@@ -1133,6 +1133,7 @@ window.KUMATA_GAMES = [
       "パズル名人では とんがり3つで 立方体、コップの 中に コップ、リングに 棒を 通す… ちがう形の 組み合わせを 見つけよう! 全30ステージ。",
     emoji: "📦", color: "#3f8fe0",
     apk: APK_RELEASE + "Katazuke.apk",
+    youtube: "https://youtube.com/shorts/u6wv02r2IP8",
     screenshots: ["ss1b.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg", "ss7.jpg"],
     controls: {
       pc: [
