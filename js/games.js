@@ -1018,7 +1018,7 @@ window.KUMATA_GAMES = [
   {
     id: "KumataMokei",
     title: "クマタの模型屋さん",
-    icon: "KumataMokei_icon.png",
+    icon: "KumataMokei_icon2.png",
     seo: {
       title: "3Dモデリング「クマタの模型屋さん」 ブロックを組み合わせて模型を作る無料ゲーム",
       description: "球・直方体・円柱・円錐・ドーナツなど10種類のブロックを組み合わせて模型を作る3Dゲーム。お客さんの注文どおりに作って100点満点で採点。大きさは1mmきざみ、回転は15°きざみ。自由制作の作品はSTL・OBJ・GLBで書き出して3Dプリンターにも。PC・スマホのブラウザで無料で遊べます。",
@@ -1084,7 +1084,7 @@ window.KUMATA_GAMES = [
   {
     id: "KumataShuri",
     title: "クマタの修理屋さん",
-    icon: "KumataShuri_icon.png",
+    icon: "KumataShuri_icon2.png",
     seo: {
       title: "3Dパズル「クマタの修理屋さん」 割れた茶わん・花びん・つぼを組み立てて直す無料ゲーム",
       description: "割れた陶磁器を3Dパズルのように組み立てて直すゲーム。破片を回転リングで45°ずつ回して向きを合わせ、柄や割れ口をヒントに正しい場所へ。最後は金つぎで仕上げ！茶わん・花びん・つぼの全30品。PC・スマホのブラウザで無料で遊べます。",
