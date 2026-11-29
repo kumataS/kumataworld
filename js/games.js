@@ -1031,6 +1031,7 @@ window.KUMATA_GAMES = [
       "空母は 艦載機、戦艦は 巡洋艦を したがえて 艦隊を 組む。魚雷を いろんな 向きに 撃つと 航跡で 位置が ばれるぞ! 11面からは 高速の 小型艦と 3つに 分かれる クラスター爆弾も 登場! 全20面、さいごは リプレイで 敵の 動きが 見られるよ。",
     emoji: "🌊", color: "#1f5fa8",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg", "ss7.jpg"],
+    youtube: "https://youtube.com/shorts/W6PB_GP1m44",
     controls: {
       pc: [
         { key: "マスを クリック", action: "魚雷を 撃つ マスを えらぶ → 魚雷発射" },
