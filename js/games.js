@@ -986,12 +986,12 @@ window.KUMATA_GAMES = [
   {
     id: "KumataPenki",
     title: "クマタのペンキ屋さん",
-    icon: "KumataPenki_icon.png",
+    icon: "KumataPenki_icon2.png",
     seo: {
       title: "色づくりゲーム「クマタのペンキ屋さん」 R・G・Bでお題の色を作る無料ゲーム",
       description: "2秒だけ見えるお題の色をおぼえて、R（赤）・G（緑）・B（青）のバーで同じ色を作るゲーム。ぴったりなら100点！光の三原色のしくみが遊びながらわかります。PC・スマホのブラウザで無料で遊べます。",
     },
-    category: "edu", subject: "図工",
+    category: "edu", subject: "美術",
     tagline: "お題の 色を おぼえて、R・G・B で 作ろう!",
     description:
       "ペンキ屋さんの クマタと いっしょに 色づくりに チャレンジ! お題の 色が 見えるのは たったの 2秒。\n" +
