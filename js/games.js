@@ -1060,6 +1060,7 @@ window.KUMATA_GAMES = [
       "破片を クリックすると 回転リングが 出るので、なぞって 45°ずつ 回して 向きを 合わせよう。柄の つながりや 割れ口の 形が ヒント!\n" +
       "向きが 合った 破片を 器の 欠けた 場所へ 持っていき、緑に 光ったら くっつく。さいごは 金つぎで キラキラに しあげ! 初級(茶わん)・中級(花びん)・上級(つぼ) 全30品。",
     emoji: "🏺", color: "#c8962a",
+    apk: APK_RELEASE + "KumataShuri.apk",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg", "ss7.jpg"],
     controls: {
       pc: [
