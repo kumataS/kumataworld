@@ -1031,6 +1031,7 @@ window.KUMATA_GAMES = [
       "お手本と 組み立て工程は 見たいときだけ 見られるよ。できあがったら 種類・大きさ・場所・向き・くっつき方で 100点満点の 採点。\n" +
       "自由制作では すきな 模型を 作って 保存。STL・OBJ・GLB・JSON で 書き出せるので 3Dプリンターや 3Dソフトでも つかえるよ。",
     emoji: "🧱", color: "#3f7fd8",
+    apk: APK_RELEASE + "KumataMokei.apk",
     youtube: "https://youtube.com/shorts/FL2brALLkVo",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg"],
     controls: {
