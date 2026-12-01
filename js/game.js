@@ -222,7 +222,7 @@
   function setStat(key, n) {
     if (n == null) return;
     const td = document.querySelector(`#info-table [data-stat="${key}"]`);
-    if (td) td.textContent = L(`${counter.fmt(n)} かい`, `${counter.fmt(n)}`);
+    if (td) td.textContent = L(`${counter.fmt(n)} かい`, `${counter.fmt(n)} ${n === 1 ? "time" : "times"}`);
   }
   if (statRows.length) {
     counter.getAll().then(all => {

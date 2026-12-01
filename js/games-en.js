@@ -1,8 +1,9 @@
-// ゲームの 説明の 英語(English ボタンの とき つかう)。ゲーム名(title)は 日本語の まま。
+// ゲームの 英語(English ボタンの とき つかう)。アイコン画像は そのまま。
 // キーは games.js の id。ここに ない ゲームは 日本語の まま 出る。
-// { tagline, description(改行は \n), controls: { pc: [{key, action}], touch: [...] } }
+// { title, tagline, description(改行は \n), controls: { pc: [{key, action}], touch: [...] } }
 window.KUMATA_GAMES_EN = {
   "いちどういっとにふよんじゅうさんけん": {
+    "title": "Japan's 47 Prefectures Quiz",
     "tagline": "Look at the shape and name the Japanese prefecture!",
     "description": "The shapes of Japan's 47 prefectures appear little by little. Pick your answer from the name buttons (with kanji and Roman letters)!\nAs time passes, hint balls pop up. They show famous local products, sightseeing spots, mountains and rivers, neighboring prefectures, capital cities, and more.\nA right answer is +100 points, and a wrong answer is -10 points. You can set the time limit for each question from 1 to 99 seconds. Try to get all 47 questions right!",
     "controls": {
@@ -37,6 +38,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "AroundtheWorld!": {
+    "title": "Around the World!",
     "tagline": "Look at the shape and name all 195 countries!",
     "description": "The shapes of the world's countries appear little by little. Pick your answer from the country buttons (in Japanese and English, color-coded by continent)!\nHint balls come in 3 steps: population, area and GDP → mountains, rivers, lakes and World Heritage Sites → the capital city.\nNormal mode gives you 47 questions from 195 countries. In \"195ALL\" mode, you take on all 195 countries! There's an online ranking too.",
     "controls": {
@@ -71,6 +73,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "PlusMinus": {
+    "title": "PlusMinus",
     "tagline": "Make math sums and clear multiples of 10!",
     "description": "\"+\", \"−\" and number blocks fall in sets of 2! Line them up to make a math problem. When the answer is 10, 20, 30... (a multiple of 10), the whole row disappears.\nNumbers next to each other become a bigger number, like \"5 4 → 54\". And \"− −\" in a row turns into \"+\"!\nThe bigger the math problem you clear, the more points you get! Great for brain training and math practice.",
     "controls": {
@@ -109,6 +112,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "Wakuwaku": {
+    "title": "Waku-Waku Shape Puzzle",
     "tagline": "Pack the shapes perfectly into the frame!",
     "description": "Circles, triangles, squares, stars, diamonds... Drag shapes that all have the same area, and see how many you can fit inside the frame!\nYou can rotate the shapes, but they can't overlap other shapes or the frame. Here's the trick: you can't use the same kind of shape as the frame.\nPlay \"Stage Mode\" with 13 stages, or \"Free Mode\" where you choose the frame and time limit yourself. There's an online ranking too!",
     "controls": {
@@ -147,6 +151,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "DiceCalculation": {
+    "title": "Dice Calculation",
     "tagline": "Make math sums with dice and hit the target number!",
     "description": "Roll the dice and line up the numbers. Combine them with the \"+\" and \"−\" dice to make a math problem!\nNumbers next to each other become a bigger number, like \"1 and 3 → 13\". Make the answer (Result) match the Target number to clear it!\nLEVEL 1 has 1 math problem. LEVEL 2 has 10 rows and columns on a 5×5 board. LEVEL 3 has 15 on a 5×10 board. Give them a try!",
     "controls": {
@@ -185,6 +190,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "クマタのお水屋さん": {
+    "title": "Kumata's Water Shop",
     "tagline": "Measure just the right amount of water with no markings!",
     "description": "Welcome to little Kumata's water shop! Make the exact amount of water each customer orders, using only containers with no markings!\nFill a container with water, pour it into another one, throw away the extra... Think hard to get the exact amount!\nThe less water you throw away or leave over, the more points you get. 30 puzzles in all, and the last ones are super hard! If you get stuck, press \"Check Answer\" to see the steps.",
     "controls": {
@@ -223,6 +229,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "クマタのパン屋さん": {
+    "title": "Kumata's Bakery",
     "tagline": "Guess by eye and cut the dough to just the right weight!",
     "description": "Little Kumata becomes a baker! The cat shop manager gives orders like \"Make ◯ pieces of ~, meow!\"\nTap 2 points around the dough to draw a straight line, and Kumata cuts it with a big knife. But Kumata's cutting is a little sloppy...\nThe dough is shaped like a hill that puffs up in the middle. Think about its height, not just how big it looks, put the pieces on the squares, and press \"Done\"! The smaller the difference, the more points you get. Place them all quickly for a speed bonus. 30 puzzles in all.",
     "controls": {
@@ -257,6 +264,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "AngouMistery(英語版)": {
+    "title": "Mystery of the Lost Island",
     "tagline": "Crack the English code and solve the island's mystery!",
     "description": "The islanders' English has turned into a code where the letters are all swapped around!\nPlay as Kumata, talk to the islanders, explore the island, and swap the letters A–Z to crack the code.\nPress the \"Japanese Translation\" button to see the solved lines in Japanese. 4 episodes in all. At the end, try to crack all 26 letters!",
     "controls": {
@@ -295,6 +303,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "AngouMistery(日本語版)": {
+    "title": "The Animals' Secret Mansion",
     "tagline": "Crack the hiragana code and solve the case!",
     "description": "The animals' words have turned into a \"code\" where the hiragana letters are all mixed up!\nPlay as Kumata, talk to the animals, check things in the rooms, and swap letters on the hiragana panel to crack the code. Letters you solve correctly turn red.\nOnce you can read their words, figure out the truth behind the case! 4 episodes: a big house, an animal village, a forest lab, and ancient ruins.",
     "controls": {
@@ -333,6 +342,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "ElementWars": {
+    "title": "O-kun's Journey Through the Sea of Elements! (Demo)",
     "tagline": "Collect elements and fight with chemical reactions!",
     "description": "A 3D action game where O-kun, the oxygen boy, explores the world of elements!\nCombine the elements you collect along the way to shoot chemical reaction shots, and beat enemies and bosses. You can look up the elements you collect in the encyclopedia.\nIn this demo, you can play 3 stages: hydrogen, carbon and iron. (The game data is big, so the first load takes a while.)",
     "controls": {
@@ -391,6 +401,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "BallDown": {
+    "title": "BALL DOWN",
     "tagline": "Tilt the disk and drop the ball into the hole!",
     "description": "Tilt the disk to roll the ball, drop it into the hole, and go down to the next level!\nIf the ball falls off the disk, it's game over. Each stage has 5 levels, and the time limit is 120 seconds. The faster you clear it, the bigger the bonus!\nWatch out for blockers that move up and down, and disks that spin round and round... Take on all 5 stages!",
     "controls": {
@@ -409,6 +420,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "JumpSurvival": {
+    "title": "JUMP SURVIVAL",
     "tagline": "Bend the board and jump! Run from the tiger!",
     "description": "Drag the board to bend it, then let go to jump the opposite way! Land on a platform floating in the sea to clear the stage.\nAfter 5 seconds, the tiger bites you! Watch out for the ceiling, falling rocks and lightning, and the sea too.\nSlippery icebergs, sinking leaves, white clouds that get heavy, rainbows that carry you... From stage 21, there's wind and rain too! Take on all 30 stages.",
     "controls": {
@@ -439,6 +451,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "SkiBigAir": {
+    "title": "SKI BIG AIR",
     "tagline": "Make a huge jump and land cool tricks!",
     "description": "One shot on the big kicker! Run-up → takeoff → air tricks → landing. Go for a high score!\nYou get points for how hard your tricks are (spins, flips, grabs and more), how well you do them, and how cleanly you land.\n2 modes: \"FREE\", where any tricks you like get scored, and \"CHALLENGE\", where you try the tricks you're given. Choose a skier or a snowboarder!",
     "controls": {
@@ -501,6 +514,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "BallHockey": {
+    "title": "BallHockey",
     "tagline": "A hockey battle with balls and shots!",
     "description": "Move your player left and right to hit the ball back and protect your goal!\nGet 1 point by putting the ball in the other goal or hitting your opponent with a shot. When you run low on shots, hit the ball against the wall to get more.\n\"SOLO\" is a battle against the CPU (5 levels of strength), and \"DUO\" is an online battle for 2 players!",
     "controls": {
@@ -527,6 +541,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "はさみん": {
+    "title": "Hasamin",
     "tagline": "A board game where you surround and capture pieces!",
     "description": "Take turns moving pieces on a diamond-shaped board. Block every space around an opponent's piece to capture it.\nYou can put captured pieces back on the board and use them! Your score depends on how many pieces you have left and how many you captured.\nPlay Solo (vs. AI), or online in Duo (2 players) or Trio (3 players). You can also choose whether \"Undo\" is allowed or not.",
     "controls": {
@@ -561,6 +576,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "GoritaDaidasso": {
+    "title": "Gorita's Great Escape",
     "tagline": "Push rocks and escape the cage! A gorilla puzzle adventure",
     "description": "Gorita the gorilla is locked in a cage! Push rocks to open a path and head for the goal door.\nEvery push uses up energy! Eat bananas to get it back, and think carefully about which rocks to push.\nSquash the chasing slimes between rocks to beat them! 10 stages in all, from 11×11 squares up to a giant 101×101 maze.",
     "controls": {
@@ -591,6 +607,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "GoritaDaidasso2": {
+    "title": "Gorita's Great Escape 2",
     "tagline": "Smash the color blocks and change the maze!",
     "description": "Gorita is escaping again! Hit a block next to you, and all the blocks of the same color go up or down together!\nRaised blocks are walls, and lowered blocks are paths. Every hit totally changes the shape of the maze.\nThe slimes move 1 step each time Gorita moves 1 step, turn by turn. Trap them in pitfalls as you head for the goal! 10 stages in all.",
     "controls": {
@@ -633,6 +650,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "GoritaDaidasso3": {
+    "title": "Gorita's Great Escape 3",
     "tagline": "Pull rocks with a magnet and block the slimes!",
     "description": "Gorita has a magnet on his back! Walk away from a rock and it follows you. (You can't push rocks.)\nBlock the path with rocks, dodge the chasing slimes, and head for the shining goal door.\nUse a banana to break the rock in front of you! The mazes get bigger and bigger, and the last one is 101×101. 30 stages in all!",
     "controls": {
@@ -667,6 +685,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "GoritaDaidasso4": {
+    "title": "Gorita's Great Escape 4",
     "tagline": "Spin the doors and lose the slimes!",
     "description": "Turn the revolving door (I-shape or L-shape) that Gorita is touching, and the path changes. Lose the slimes chasing you and escape!\nTurn a red door, and every red door on the stage turns with it. A white door turns only by itself.\nYou can also swap doors with the 3 doors you carry (pick white or red). Head for the glowing goal door! 10 stages in all.",
     "controls": {
@@ -713,6 +732,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "CatsWayHome": {
+    "title": "Cat's Way Home",
     "tagline": "Dodge the moving blocks and get the cat home!",
     "description": "Every time the cat moves 1 square, all blocks of one color move 1 square, following the arrow order (like \"Red, Up\").\nRead the next orders and move so you don't bump into anything. Reach home to clear!\n10 stages in all. There's also a ranking where fewer moves puts you higher.",
     "controls": {
@@ -755,6 +775,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "Cat'sWayHome2": {
+    "title": "Cat's Way Home 2",
     "tagline": "Slide the tiles, connect the road, and get the cat home!",
     "description": "Help the cat in the middle of the board get back home. Home is in one of the 4 corners.\nEach move, choose to \"walk the cat 1 square\" or \"slide 1 tile.\" The slimes get closer every move, so be careful!\nThe board gets bigger: 5×5 → 7×7 → 9×9.",
     "controls": {
@@ -793,6 +814,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "迷子ペンギン": {
+    "title": "Little Lost Penguin",
     "tagline": "Jump across the floating ice and head home!",
     "description": "Help the lost penguin get back to its \"home iceberg\" up north!\nJump across the ice floating in the sea. But each piece of ice can only hold so much weight. Too much, and it breaks!\nWatch out for tricky foxes, big waves from walruses, and heavy polar bears... But the seals are friends who help you out of trouble. 10 stages in all, Lost 1 to 10!",
     "controls": {
@@ -823,6 +845,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "ColorColor": {
+    "title": "colorcolor",
     "tagline": "Draw lines and paint the squares your color!",
     "description": "Press and drag on the board to draw a line 5 squares long. Squares the line touches change color!\nColors have a strength order (Yellow ▶ Blue ▶ Green ▶ Red ▶ Yellow). Changed squares eat the colors next to them and make chains (up to 3 chains).\nYou get 10 lines. How many blue squares can you make? If the count is the same, the faster time ranks higher. Take the ranking challenge!",
     "controls": {
@@ -857,6 +880,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "ClimbClimb": {
+    "title": "ClimbClimb",
     "tagline": "Move your hands and feet one at a time to reach the top!",
     "description": "Pick a hold (red, yellow, green, or blue), then use the left hand, right hand, left foot, or right foot button to put that limb on it. Climb to the top to clear!\nThe points for each color (+1 / 0 / -1 / -5) change every time. If you can't reach, it's -1. A total of -7 means game over.\nHolds that disappear, crumbling snow, walls that lean out over you... 10 stages in all. After the goal, you can watch a replay of your climb!",
     "controls": {
@@ -907,6 +931,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "DonguriSoudatsu": {
+    "title": "Acorn Battle",
     "tagline": "Catch squirrels with a big basket and take back the acorns!",
     "description": "In the forest clearing, squirrels are carrying acorns to their nest! Kumata drops a big basket over them to get the acorns back.\nCatch a squirrel holding an acorn, and you get it back. But catch one without an acorn, and it bites you for -1...\nFluffy piles of leaves are squirrels hiding underneath! If too many acorns pile up in the nest, it's game over. 5 stages in all.",
     "controls": {
@@ -933,6 +958,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "GearBall": {
+    "title": "Rolling Gear Factory",
     "tagline": "Link the gears and carry the balls to the boxes!",
     "description": "Welcome to the mystery toy factory! Put gears in the holes and carry the falling balls to the boxes in this physics puzzle.\nLink a white gear to the red or blue power gear, and it starts to turn. Gears that link turn the opposite way.\nSend each ball to the box with the same picture in front! The fewer points you use to clear, the more ★ you get. 25 stages in all.",
     "controls": {
@@ -963,6 +989,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "Sensuikan": {
+    "title": "Submarine vs. Big Fleet",
     "tagline": "Figure out where the hidden fleet is and sink it with torpedoes!",
     "description": "You can't see under the sea! Become a submarine captain and fire torpedoes at the squares where the enemy fleet might be.\nSquares you hit glow blue. Each turn, the enemy moves 1 square or changes direction, and even tries to trick you.\nIf an enemy ship reaches your submarine's row, it's game over! 15×15 (normal) and 21×21 (hard), 10 stages each. At the end, watch a replay of how the enemy moved.",
     "controls": {
@@ -997,6 +1024,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "KumataCook": {
+    "title": "Kumata's Restaurant",
     "tagline": "Pick ingredients and cooking methods to make the dish that was ordered!",
     "description": "Little Kumata becomes a cook! Make dishes to match the orders from the shop's cat manager.\nOpen the big fridge and pick ingredients. Then on the counter, cut, mix, grill, boil, deep-fry... Think about the 11 cooking methods and the times, then press \"Done!\"\nYou're scored on ingredients, steps, order, and time. 70 points or more is a pass. 30 dishes in all, in Beginner, Intermediate, and Advanced. If you can't make it, you can see the model answer.",
     "controls": {
@@ -1031,6 +1059,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "GearGear3D": {
+    "title": "Rolling Factory 3D",
     "tagline": "Build with blocks and roll the balls into the boxes!",
     "description": "A 3D puzzle in the toy factory! Place blocks inside the 3D frame and carry the balls falling from the funnel above to the box of the same color.\nCubes, triangular prisms, cylinders, spheres, triangular pyramids, rectangular blocks... You can move and rotate the blocks. Marbles, bouncy tennis balls, and heavy iron balls all roll differently!\nTurn the camera and think from above and from the side. Clear with fewer blocks to get 3 ★. 60 stages in all, from Beginner to Super Advanced.",
     "controls": {
@@ -1073,6 +1102,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "KumataPenki": {
+    "title": "Kumata's Paint Shop",
     "tagline": "Remember the target color and make it with R, G, and B!",
     "description": "Try making colors with Kumata the painter! You only get to see the target color for 2 seconds.\nOnce you've got it memorized, move the bars in order, R (red) → G (green) → B (blue), to make the same color. When you move the bars, Kumata paints with the paint for you.\nA perfect match gets 100 points! You'll learn how the three primary colors of light work while you play.",
     "controls": {
@@ -1107,6 +1137,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "KumataMokei": {
+    "title": "Kumata's Model Shop",
     "tagline": "Put blocks together to build models!",
     "description": "Customers send orders to Kumata's model shop. A snowman, a rocket, a lighthouse, a castle... 12 orders in all.\nPlace 10 kinds of blocks: sphere, rectangular block, cube, board, triangular pyramid, triangular prism, cylinder, half sphere, cone, and donut. Size goes in 1 mm steps and rotation in 15° steps. Pull a sphere's radius out from the center to make it bigger!\nYou can see the example and the building steps only when you want to. When you're done, you're scored out of 100 on kind, size, place, direction, and how blocks are joined.\nIn Free Build, make any model you like and save it. You can export it as STL, OBJ, GLB, or JSON, so you can use it with 3D printers and 3D software too.",
     "controls": {
@@ -1153,6 +1184,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "Sensuikan3D": {
+    "title": "Submarine vs. Big Fleet 3D",
     "tagline": "Fire torpedoes from under the sea and protect the floating island!",
     "description": "\"Submarine vs Big Fleet\" is now 3D! A hidden enemy fleet is closing in on the floating island in the middle. Look down at the sea surface and fire torpedoes at the squares where the enemy might be.\nYou face enemy missiles under the sea! Move your 3-square submarine forward, turn, rise, or dive to dodge them. You won't know where they'll land until they hit...\nAircraft carriers lead fighter planes, and battleships lead cruisers, to form fleets. If you fire torpedoes in lots of directions, their trails will give away your position! From stage 11, fast small ships and cluster bombs that split into 3 appear too! 20 stages in all. At the end, watch a replay of how the enemy moved.",
     "controls": {
@@ -1187,6 +1219,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "KumataShuri": {
+    "title": "Kumata's Repair Shop",
     "tagline": "Fix broken pottery like a puzzle!",
     "description": "Little Kumata runs a pottery repair shop. Customers bring in broken bowls, vases, and jars.\nClick a piece and rotation rings appear. Trace them to turn the piece 45° at a time and line it up. Matching patterns and the shapes of the broken edges are your hints!\nCarry a lined-up piece to the missing spot on the pottery. When it glows green, it sticks. Finish with gold repair to make it sparkle! Beginner (bowls), Intermediate (vases), and Advanced (jars), 30 pieces of pottery in all.",
     "controls": {
@@ -1233,6 +1266,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "Katazuke": {
+    "title": "Kumata's Tidy-Up",
     "tagline": "Pack the blocks into the box with no gaps!",
     "description": "Tidy up with Kumata! It's a 3D puzzle where you put as many of the blocks scattered on the desk as you can into a clear box.\nWhen you grab a block, time stops, and you move and rotate it with arrows. Let go, and it falls with gravity and stops, just like real blocks. Sticking out over the edge of the box is a no-no!\nUse square, triangle, hexagon, and cylinder boxes, plus the empty spaces in triangular prisms, cylinders, spheres, cones, cups, and rings, to pack more in. Get up to 3 ★ based on how full the box is.\nIn Puzzle Master, make a cube from 3 pointy pieces, put a cup inside a cup, slide a stick through a ring... Find ways to fit different shapes together! 30 stages in all.",
     "controls": {
@@ -1283,6 +1317,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "PuniPuni": {
+    "title": "Puni-puni's Adventure",
     "tagline": "Puni-puni the jellyfish's big adventure under the sea!",
     "description": "To get back the \"Shell of Light,\" Puni-puni the jellyfish sets off for the bottom of the sea!\nStretch your tentacles to zap enemies and bubbles. Jump again in the middle of a jump to float softly. Take a rock into your body to block attacks!\nA boss waits at the end of each stage. Each time you beat one, you get a new power: glowing, rock throwing, jet swimming, charged zap, bubble shield, and tentacle of light.\n7 stages in all: Coral Forest, Rocky Sea, Seaweed Maze, Sunken Ship Sea, Deep Sea Valley, Undersea Volcano, and Dark Undersea Castle.",
     "controls": {

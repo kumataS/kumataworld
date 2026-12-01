@@ -1,7 +1,7 @@
 // 共通の便利関数
 const CATEGORIES = {
   edu:  { label: L("まなぶ", "Learn"), icon: "📚" },
-  play: { label: L("あそぶ", "Play"), icon: "🎮" },
+  play: { label: L("あそぶ", "Fun"), icon: "🎮" },
 };
 
 // 端末の判定

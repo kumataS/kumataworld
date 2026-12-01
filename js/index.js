@@ -22,8 +22,8 @@
     if (reviews && reviews.enabled) pfs.push(`<a class="pf pf-link pf-review" href="${detail}#reviews" title="${L("みんなの かんそう", "Reviews")}"><span aria-hidden="true">💬</span> <b data-review-count>-</b><span class="sr-only">${L(" けんの かんそう", " reviews")}</span></a>`);
 
     const stats = [];
-    if (webgl) stats.push(L(`<span class="stat" data-stat="plays">▶ あそばれた <b>-</b> かい</span>`, `<span class="stat" data-stat="plays">▶ Plays: <b>-</b></span>`));
-    if (game.apk || game.googlePlay) stats.push(L(`<span class="stat" data-stat="downloads">⬇ ダウンロード <b>-</b> かい</span>`, `<span class="stat" data-stat="downloads">⬇ Downloads: <b>-</b></span>`));
+    if (webgl) stats.push(L(`<span class="stat" data-stat="plays">▶ あそばれた <b>-</b> かい</span>`, `<span class="stat" data-stat="plays">▶ Played <b>-</b> <span class="u">times</span></span>`));
+    if (game.apk || game.googlePlay) stats.push(L(`<span class="stat" data-stat="downloads">⬇ ダウンロード <b>-</b> かい</span>`, `<span class="stat" data-stat="downloads">⬇ Downloaded <b>-</b> <span class="u">times</span></span>`));
 
     return `
       <article class="card" data-game-id="${esc(game.id)}">
@@ -62,6 +62,8 @@
         el.querySelectorAll("[data-stat]").forEach(s => {
           const v = (all[s.dataset.stat] || {})[id];
           s.querySelector("b").textContent = counter.fmt(v);
+          const u = s.querySelector(".u");   // 英語: 1 time / 2 times
+          if (u) u.textContent = (v || 0) === 1 ? "time" : "times";
         });
       });
     });

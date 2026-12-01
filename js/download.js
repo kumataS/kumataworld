@@ -39,7 +39,7 @@
       <p class="dl-gp-note">${L("Google Play から インストール できるよ!アップデートも 自動で とどくよ。", "Install it from Google Play! Updates come automatically.")}</p>
       ${game.apk ? `<details class="dl-apk-alt"><summary>${L("Google Play が つかえない ときは(APK を ちょくせつ ダウンロード)", "Can't use Google Play? (Download the APK directly)")}</summary>${apkBtn}</details>` : ""}`
       : apkBtn}
-      ${counter && counter.enabled ? L(`<div class="dl-count">これまでの ダウンロード <b id="dl-count">-</b> かい</div>`, `<div class="dl-count">Downloads so far: <b id="dl-count">-</b></div>`) : ""}
+      ${counter && counter.enabled ? L(`<div class="dl-count">これまでの ダウンロード <b id="dl-count">-</b> かい</div>`, `<div class="dl-count">Downloaded <b id="dl-count">-</b> <span id="dl-count-u">times</span> so far</div>`) : ""}
     </div>
 
     ${gp ? "" : `<div class="panel">
@@ -63,7 +63,11 @@
     </p>`;
 
   const countEl = document.getElementById("dl-count");
-  const show = n => { if (countEl && n != null) countEl.textContent = counter.fmt(n); };
+  const show = n => {
+    if (countEl && n != null) countEl.textContent = counter.fmt(n);
+    const u = document.getElementById("dl-count-u");   // 英語: 1 time / 2 times
+    if (u && n != null) u.textContent = n === 1 ? "time" : "times";
+  };
 
   if (counter && counter.enabled) counter.get("downloads", game.id).then(show);
 

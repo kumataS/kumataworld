@@ -1,7 +1,7 @@
 // 言語の 切りかえ(日本語 / English)。基本は 日本語。
 // ・えらんだ 言語は この ブラウザに おぼえる(localStorage "kw_lang")。URL に ?lang=en / ?lang=ja でも 切りかえられる
 // ・ページの 文字:HTML は data-en="英語" を つけた ところを 入れかえ、JS は L("日本語", "English") で 書く
-// ・ゲームの 説明:games-en.js(KUMATA_GAMES_EN)の 英語を つかう。ゲーム名(title)と アイコンは 日本語の まま
+// ・ゲームの 名前・説明:games-en.js(KUMATA_GAMES_EN)の 英語を つかう。アイコン画像は そのまま
 //   英語が まだ ない ゲームは 日本語の まま 出る
 (function () {
   let lang = "ja";
@@ -24,6 +24,7 @@
     (window.KUMATA_GAMES || []).forEach(g => {
       const t = en[g.id];
       if (t) {
+        if (t.title) g.title = t.title;
         if (t.tagline) g.tagline = t.tagline;
         if (t.description) g.description = t.description;
         if (t.controls) g.controls = t.controls;
