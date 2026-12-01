@@ -1171,6 +1171,7 @@ window.KUMATA_GAMES = [
       "各面の さいごには ボスが まっていて、たおすたびに 発光・岩投げ・ジェット泳ぎ・ため電撃・泡バリア・光の触手と 新しい 力が ふえていく。\n" +
       "サンゴの森・岩場の海・海藻の迷路・沈没船の海・深海の谷・海底火山・暗黒の海底城の 全7面。",
     emoji: "🪼", color: "#3aa7e0",
+    apk: APK_RELEASE + "PuniPuni.apk",
     youtube: "https://youtube.com/shorts/cnthbyJkYv8",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
