@@ -28,7 +28,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=61">
+  <link rel="stylesheet" href="css/style.css?v=78">
 </head>
 <body>
 
@@ -39,15 +39,15 @@
         <span class="logo-text">kumata<span class="w">World</span><span class="bang">!</span></span>
       </a>
       <nav class="nav">
-        <a class="home" href="index.html">ホーム</a>
-        <a class="edu" href="index.html#edu">まなぶ</a>
-        <a class="play" href="index.html#play">あそぶ</a>
+        <a class="home" href="index.html" data-en="Home">ホーム</a>
+        <a class="edu" href="index.html#edu" data-en="Learn">まなぶ</a>
+        <a class="play" href="index.html#play" data-en="Play">あそぶ</a>
       </nav>
     </div>
   </header>
 
   <main class="wrap" id="detail">
-    <a class="back" href="index.html">← ゲーム いちらんに もどる</a>
+    <a class="back" href="index.html" data-en="← Back to the game list">← ゲーム いちらんに もどる</a>
 
     <div class="detail-head">
       <h1 id="g-title">ゲーム</h1>
@@ -63,14 +63,14 @@
         <div class="stage-tools" id="stage-tools"></div>
 
         <div class="panel">
-          <h2>📝 どんな ゲーム?</h2>
+          <h2 data-en="📝 What kind of game?">📝 どんな ゲーム?</h2>
           <div id="g-desc"></div>
         </div>
 
         <div class="panel reviews" id="reviews"></div>
 
         <div class="panel">
-          <h2>📸 スクリーンショット</h2>
+          <h2 data-en="📸 Screenshots">📸 スクリーンショット</h2>
           <div class="shots-main" id="shots-main"></div>
           <div class="shots-thumbs" id="shots-thumbs"></div>
         </div>
@@ -81,13 +81,13 @@
         <div class="panel get-panel" id="get-panel"></div>
 
         <div class="panel">
-          <h2>🕹️ そうさ せつめい</h2>
+          <h2 data-en="🕹️ Controls">🕹️ そうさ せつめい</h2>
           <div class="controls-switch" id="controls-switch"></div>
           <ul class="controls-list" id="controls-list"></ul>
         </div>
 
         <div class="panel">
-          <h2>ℹ️ じょうほう</h2>
+          <h2 data-en="ℹ️ Info">ℹ️ じょうほう</h2>
           <table class="info-table" id="info-table"></table>
         </div>
       </aside>
@@ -99,13 +99,15 @@
     <div>© <span id="year"></span> kumataWorld!</div>
   </footer>
 
-  <script src="js/games.js?v=77"></script>
-  <script src="js/common.js?v=61"></script>
-  <script src="js/counter-config.js?v=61"></script>
-  <script src="js/counter.js?v=61"></script>
-  <script src="js/reviews.js?v=61"></script>
-  <script src="js/game.js?v=61"></script>
-  <script src="js/video-modal.js?v=61"></script>
-  <script src="js/game-reviews.js?v=61"></script>
+  <script src="js/games.js?v=78"></script>
+  <script src="js/games-en.js?v=78"></script>
+  <script src="js/i18n.js?v=78"></script>
+  <script src="js/common.js?v=78"></script>
+  <script src="js/counter-config.js?v=78"></script>
+  <script src="js/counter.js?v=78"></script>
+  <script src="js/reviews.js?v=78"></script>
+  <script src="js/game.js?v=78"></script>
+  <script src="js/video-modal.js?v=78"></script>
+  <script src="js/game-reviews.js?v=78"></script>
 </body>
 </html>

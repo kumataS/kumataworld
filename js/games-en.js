@@ -1,0 +1,1327 @@
+// ゲームの 説明の 英語(English ボタンの とき つかう)。ゲーム名(title)は 日本語の まま。
+// キーは games.js の id。ここに ない ゲームは 日本語の まま 出る。
+// { tagline, description(改行は \n), controls: { pc: [{key, action}], touch: [...] } }
+window.KUMATA_GAMES_EN = {
+  "いちどういっとにふよんじゅうさんけん": {
+    "tagline": "Look at the shape and name the Japanese prefecture!",
+    "description": "The shapes of Japan's 47 prefectures appear little by little. Pick your answer from the name buttons (with kanji and Roman letters)!\nAs time passes, hint balls pop up. They show famous local products, sightseeing spots, mountains and rivers, neighboring prefectures, capital cities, and more.\nA right answer is +100 points, and a wrong answer is -10 points. You can set the time limit for each question from 1 to 99 seconds. Try to get all 47 questions right!",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click",
+          "action": "Choose an answer / Open a hint ball"
+        },
+        {
+          "key": "+ / −",
+          "action": "Change the time limit for each question"
+        },
+        {
+          "key": "PAUSE",
+          "action": "Pause"
+        },
+        {
+          "key": "HOME",
+          "action": "Go back to the home screen"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Choose an answer / Open a hint ball"
+        },
+        {
+          "key": "Swipe",
+          "action": "Scroll the answer list"
+        }
+      ]
+    }
+  },
+  "AroundtheWorld!": {
+    "tagline": "Look at the shape and name all 195 countries!",
+    "description": "The shapes of the world's countries appear little by little. Pick your answer from the country buttons (in Japanese and English, color-coded by continent)!\nHint balls come in 3 steps: population, area and GDP → mountains, rivers, lakes and World Heritage Sites → the capital city.\nNormal mode gives you 47 questions from 195 countries. In \"195ALL\" mode, you take on all 195 countries! There's an online ranking too.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click",
+          "action": "Choose an answer / Open a hint ball"
+        },
+        {
+          "key": "+ / −",
+          "action": "Change the time limit for each question"
+        },
+        {
+          "key": "195ALL",
+          "action": "Start the all-195-countries mode"
+        },
+        {
+          "key": "Enter",
+          "action": "Enter your name for the ranking"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Choose an answer / Open a hint ball"
+        },
+        {
+          "key": "Swipe",
+          "action": "Scroll the answer list"
+        }
+      ]
+    }
+  },
+  "PlusMinus": {
+    "tagline": "Make math sums and clear multiples of 10!",
+    "description": "\"+\", \"−\" and number blocks fall in sets of 2! Line them up to make a math problem. When the answer is 10, 20, 30... (a multiple of 10), the whole row disappears.\nNumbers next to each other become a bigger number, like \"5 4 → 54\". And \"− −\" in a row turns into \"+\"!\nThe bigger the math problem you clear, the more points you get! Great for brain training and math practice.",
+    "controls": {
+      "pc": [
+        {
+          "key": "← →",
+          "action": "Move the blocks left and right"
+        },
+        {
+          "key": "↓",
+          "action": "Drop the blocks down"
+        },
+        {
+          "key": "Z / X",
+          "action": "Rotate the blocks"
+        }
+      ],
+      "touch": [
+        {
+          "key": "◀ ▶",
+          "action": "Move the blocks left and right (green buttons)"
+        },
+        {
+          "key": "▼",
+          "action": "Drop the blocks down"
+        },
+        {
+          "key": "Blue arrows",
+          "action": "Rotate the blocks"
+        },
+        {
+          "key": "HOME",
+          "action": "Go back to the title screen"
+        }
+      ]
+    }
+  },
+  "Wakuwaku": {
+    "tagline": "Pack the shapes perfectly into the frame!",
+    "description": "Circles, triangles, squares, stars, diamonds... Drag shapes that all have the same area, and see how many you can fit inside the frame!\nYou can rotate the shapes, but they can't overlap other shapes or the frame. Here's the trick: you can't use the same kind of shape as the frame.\nPlay \"Stage Mode\" with 13 stages, or \"Free Mode\" where you choose the frame and time limit yourself. There's an online ranking too!",
+    "controls": {
+      "pc": [
+        {
+          "key": "Drag",
+          "action": "Put shapes in the frame / Move them"
+        },
+        {
+          "key": "Wheel / Q・E",
+          "action": "Rotate a shape"
+        },
+        {
+          "key": "Delete",
+          "action": "Delete the selected shape"
+        },
+        {
+          "key": "ESC",
+          "action": "Cancel the selection"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Drag",
+          "action": "Put shapes in the frame / Move them"
+        },
+        {
+          "key": "Rotate buttons",
+          "action": "Turn a shape right / left"
+        },
+        {
+          "key": "Out of the frame",
+          "action": "Delete a shape"
+        }
+      ]
+    }
+  },
+  "DiceCalculation": {
+    "tagline": "Make math sums with dice and hit the target number!",
+    "description": "Roll the dice and line up the numbers. Combine them with the \"+\" and \"−\" dice to make a math problem!\nNumbers next to each other become a bigger number, like \"1 and 3 → 13\". Make the answer (Result) match the Target number to clear it!\nLEVEL 1 has 1 math problem. LEVEL 2 has 10 rows and columns on a 5×5 board. LEVEL 3 has 15 on a 5×10 board. Give them a try!",
+    "controls": {
+      "pc": [
+        {
+          "key": "Drag",
+          "action": "Roll a die up, down, left or right to change its number"
+        },
+        {
+          "key": "Click",
+          "action": "Switch between \"+\" and \"−\""
+        },
+        {
+          "key": "Drag +−",
+          "action": "Swap it with the die next to it"
+        },
+        {
+          "key": "ReStart",
+          "action": "Start over with a new puzzle"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Swipe",
+          "action": "Roll a die up, down, left or right to change its number"
+        },
+        {
+          "key": "Tap",
+          "action": "Switch between \"+\" and \"−\""
+        },
+        {
+          "key": "Swipe +−",
+          "action": "Swap it with the die next to it"
+        }
+      ]
+    }
+  },
+  "クマタのお水屋さん": {
+    "tagline": "Measure just the right amount of water with no markings!",
+    "description": "Welcome to little Kumata's water shop! Make the exact amount of water each customer orders, using only containers with no markings!\nFill a container with water, pour it into another one, throw away the extra... Think hard to get the exact amount!\nThe less water you throw away or leave over, the more points you get. 30 puzzles in all, and the last ones are super hard! If you get stuck, press \"Check Answer\" to see the steps.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click",
+          "action": "Choose a container / Press a button"
+        },
+        {
+          "key": "Pour → Container",
+          "action": "Pour water from the chosen container into another one"
+        },
+        {
+          "key": "Faucet / Throw Away",
+          "action": "Fill it with water / Empty it into the bucket"
+        },
+        {
+          "key": "Serve",
+          "action": "Give the chosen container to the customer"
+        },
+        {
+          "key": "Esc",
+          "action": "Stop pouring"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Choose a container / Press a button"
+        },
+        {
+          "key": "Pour → Container",
+          "action": "Pour water from the chosen container into another one"
+        }
+      ]
+    }
+  },
+  "クマタのパン屋さん": {
+    "tagline": "Guess by eye and cut the dough to just the right weight!",
+    "description": "Little Kumata becomes a baker! The cat shop manager gives orders like \"Make ◯ pieces of ~, meow!\"\nTap 2 points around the dough to draw a straight line, and Kumata cuts it with a big knife. But Kumata's cutting is a little sloppy...\nThe dough is shaped like a hill that puffs up in the middle. Think about its height, not just how big it looks, put the pieces on the squares, and press \"Done\"! The smaller the difference, the more points you get. Place them all quickly for a speed bonus. 30 puzzles in all.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Cut → Click 2 points",
+          "action": "Cut the dough along the line between the 2 points"
+        },
+        {
+          "key": "Move → Dough → Square",
+          "action": "Move the chosen dough to a square (or the work table)"
+        },
+        {
+          "key": "Knead Again",
+          "action": "Put the cut dough back together into its first shape"
+        },
+        {
+          "key": "Done",
+          "action": "Get your score"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Cut → Tap 2 points",
+          "action": "Cut the dough along the line between the 2 points"
+        },
+        {
+          "key": "Move → Dough → Square",
+          "action": "Move the chosen dough to a square"
+        }
+      ]
+    }
+  },
+  "AngouMistery(英語版)": {
+    "tagline": "Crack the English code and solve the island's mystery!",
+    "description": "The islanders' English has turned into a code where the letters are all swapped around!\nPlay as Kumata, talk to the islanders, explore the island, and swap the letters A–Z to crack the code.\nPress the \"Japanese Translation\" button to see the solved lines in Japanese. 4 episodes in all. At the end, try to crack all 26 letters!",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click",
+          "action": "Walk / Talk / Look around / Go on with the conversation"
+        },
+        {
+          "key": "Arrows / WASD",
+          "action": "Walk"
+        },
+        {
+          "key": "Space / Enter / Z",
+          "action": "Talk / Look around / Go on with the conversation"
+        },
+        {
+          "key": "Tab",
+          "action": "Open / Close the Decoder (letter swapping)"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Walk / Talk / Look around / Go on with the conversation"
+        },
+        {
+          "key": "Decoder",
+          "action": "Pick 2 letters and swap them"
+        },
+        {
+          "key": "Drag",
+          "action": "Scroll the conversation log"
+        }
+      ]
+    }
+  },
+  "AngouMistery(日本語版)": {
+    "tagline": "Crack the hiragana code and solve the case!",
+    "description": "The animals' words have turned into a \"code\" where the hiragana letters are all mixed up!\nPlay as Kumata, talk to the animals, check things in the rooms, and swap letters on the hiragana panel to crack the code. Letters you solve correctly turn red.\nOnce you can read their words, figure out the truth behind the case! 4 episodes: a big house, an animal village, a forest lab, and ancient ruins.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click",
+          "action": "Walk / Talk / Look around / Go on with the conversation"
+        },
+        {
+          "key": "Arrows / WASD",
+          "action": "Walk"
+        },
+        {
+          "key": "Space / Enter / Z",
+          "action": "Talk / Look around / Go on with the conversation"
+        },
+        {
+          "key": "Tab",
+          "action": "Open / Close the decoder panel"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Walk / Talk / Look around / Go on with the conversation"
+        },
+        {
+          "key": "Decoder panel",
+          "action": "Pick 2 letters and swap them"
+        },
+        {
+          "key": "Drag",
+          "action": "Scroll the conversation log"
+        }
+      ]
+    }
+  },
+  "ElementWars": {
+    "tagline": "Collect elements and fight with chemical reactions!",
+    "description": "A 3D action game where O-kun, the oxygen boy, explores the world of elements!\nCombine the elements you collect along the way to shoot chemical reaction shots, and beat enemies and bosses. You can look up the elements you collect in the encyclopedia.\nIn this demo, you can play 3 stages: hydrogen, carbon and iron. (The game data is big, so the first load takes a while.)",
+    "controls": {
+      "pc": [
+        {
+          "key": "↑ / ↓",
+          "action": "Forward / Back"
+        },
+        {
+          "key": "← / →",
+          "action": "Turn"
+        },
+        {
+          "key": "E / Q",
+          "action": "Up / Down"
+        },
+        {
+          "key": "Shift",
+          "action": "Dash"
+        },
+        {
+          "key": "Space",
+          "action": "Shoot"
+        },
+        {
+          "key": "Z / X",
+          "action": "Choose a shot"
+        },
+        {
+          "key": "R",
+          "action": "Radar"
+        },
+        {
+          "key": "Tab / F",
+          "action": "Element encyclopedia"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Left stick",
+          "action": "Move"
+        },
+        {
+          "key": "↑ / ↓ buttons",
+          "action": "Up / Down"
+        },
+        {
+          "key": "Element buttons",
+          "action": "Shoot"
+        },
+        {
+          "key": "Encyclopedia / radar",
+          "action": "Element encyclopedia / Radar"
+        }
+      ]
+    }
+  },
+  "BallDown": {
+    "tagline": "Tilt the disk and drop the ball into the hole!",
+    "description": "Tilt the disk to roll the ball, drop it into the hole, and go down to the next level!\nIf the ball falls off the disk, it's game over. Each stage has 5 levels, and the time limit is 120 seconds. The faster you clear it, the bigger the bonus!\nWatch out for blockers that move up and down, and disks that spin round and round... Take on all 5 stages!",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click (hold)",
+          "action": "While you hold, the disk tilts that way. The farther from the center, the more it tilts"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Touch (hold)",
+          "action": "While you hold, the disk tilts that way. The farther from the center, the stronger"
+        }
+      ]
+    }
+  },
+  "JumpSurvival": {
+    "tagline": "Bend the board and jump! Run from the tiger!",
+    "description": "Drag the board to bend it, then let go to jump the opposite way! Land on a platform floating in the sea to clear the stage.\nAfter 5 seconds, the tiger bites you! Watch out for the ceiling, falling rocks and lightning, and the sea too.\nSlippery icebergs, sinking leaves, white clouds that get heavy, rainbows that carry you... From stage 21, there's wind and rain too! Take on all 30 stages.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Drag",
+          "action": "Bend the board → Let go to jump"
+        },
+        {
+          "key": "Space",
+          "action": "Next stage / Try again"
+        },
+        {
+          "key": "R",
+          "action": "Try again"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Drag",
+          "action": "Bend the board → Let go to jump"
+        },
+        {
+          "key": "Tap",
+          "action": "Try again / Next stage / Choose a stage"
+        }
+      ]
+    }
+  },
+  "SkiBigAir": {
+    "tagline": "Make a huge jump and land cool tricks!",
+    "description": "One shot on the big kicker! Run-up → takeoff → air tricks → landing. Go for a high score!\nYou get points for how hard your tricks are (spins, flips, grabs and more), how well you do them, and how cleanly you land.\n2 modes: \"FREE\", where any tricks you like get scored, and \"CHALLENGE\", where you try the tricks you're given. Choose a skier or a snowboarder!",
+    "controls": {
+      "pc": [
+        {
+          "key": "W / S",
+          "action": "Speed up / Brake"
+        },
+        {
+          "key": "A / D",
+          "action": "Move left and right"
+        },
+        {
+          "key": "Space",
+          "action": "Take off (PERFECT at the edge of the jump)"
+        },
+        {
+          "key": "Drag",
+          "action": "Do tricks in the air"
+        },
+        {
+          "key": "Z / X",
+          "action": "Grab"
+        },
+        {
+          "key": "Shift",
+          "action": "Stop spinning"
+        },
+        {
+          "key": "R",
+          "action": "Retry"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Swipe up",
+          "action": "Start / Speed up"
+        },
+        {
+          "key": "Swipe down",
+          "action": "Brake"
+        },
+        {
+          "key": "JUMP",
+          "action": "Take off"
+        },
+        {
+          "key": "Swipe in the air",
+          "action": "Do tricks (the direction changes the trick)"
+        },
+        {
+          "key": "GRAB L / R",
+          "action": "Grab while you hold it"
+        },
+        {
+          "key": "Tap",
+          "action": "Stop spinning"
+        }
+      ]
+    }
+  },
+  "BallHockey": {
+    "tagline": "A hockey battle with balls and shots!",
+    "description": "Move your player left and right to hit the ball back and protect your goal!\nGet 1 point by putting the ball in the other goal or hitting your opponent with a shot. When you run low on shots, hit the ball against the wall to get more.\n\"SOLO\" is a battle against the CPU (5 levels of strength), and \"DUO\" is an online battle for 2 players!",
+    "controls": {
+      "pc": [
+        {
+          "key": "← →",
+          "action": "Move left and right"
+        },
+        {
+          "key": "Space",
+          "action": "Shoot (the on-screen shot button works too)"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Left/right buttons",
+          "action": "Move left and right"
+        },
+        {
+          "key": "Shot",
+          "action": "Shoot"
+        }
+      ]
+    }
+  },
+  "はさみん": {
+    "tagline": "A board game where you surround and capture pieces!",
+    "description": "Take turns moving pieces on a diamond-shaped board. Block every space around an opponent's piece to capture it.\nYou can put captured pieces back on the board and use them! Your score depends on how many pieces you have left and how many you captured.\nPlay Solo (vs. AI), or online in Duo (2 players) or Trio (3 players). You can also choose whether \"Undo\" is allowed or not.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click",
+          "action": "Choose your piece"
+        },
+        {
+          "key": "A–F",
+          "action": "Move to the chosen spot (clicking works too)"
+        },
+        {
+          "key": "Captured pieces",
+          "action": "Click → Choose where to place it"
+        },
+        {
+          "key": "Undo",
+          "action": "Take back 1 move"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Choose a piece → Tap where to move"
+        },
+        {
+          "key": "Undo",
+          "action": "Take back 1 move"
+        }
+      ]
+    }
+  },
+  "GoritaDaidasso": {
+    "tagline": "Push rocks and escape the cage! A gorilla puzzle adventure",
+    "description": "Gorita the gorilla is locked in a cage! Push rocks to open a path and head for the goal door.\nEvery push uses up energy! Eat bananas to get it back, and think carefully about which rocks to push.\nSquash the chasing slimes between rocks to beat them! 10 stages in all, from 11×11 squares up to a giant 101×101 maze.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Arrows / WASD",
+          "action": "Move (walk into a rock to push it)"
+        },
+        {
+          "key": "R",
+          "action": "Retry"
+        },
+        {
+          "key": "Enter / Space",
+          "action": "OK"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Direction buttons",
+          "action": "Move (hold to keep moving)"
+        },
+        {
+          "key": "Swipe",
+          "action": "Move 1 square"
+        }
+      ]
+    }
+  },
+  "GoritaDaidasso2": {
+    "tagline": "Smash the color blocks and change the maze!",
+    "description": "Gorita is escaping again! Hit a block next to you, and all the blocks of the same color go up or down together!\nRaised blocks are walls, and lowered blocks are paths. Every hit totally changes the shape of the maze.\nThe slimes move 1 step each time Gorita moves 1 step, turn by turn. Trap them in pitfalls as you head for the goal! 10 stages in all.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Arrows / WASD",
+          "action": "Move"
+        },
+        {
+          "key": "I J K L",
+          "action": "Hit a block / Make a pitfall"
+        },
+        {
+          "key": "Space / Tab",
+          "action": "Switch between \"Hit\" and \"Pitfall\""
+        },
+        {
+          "key": "R",
+          "action": "Retry"
+        },
+        {
+          "key": "H",
+          "action": "How to play"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Left buttons",
+          "action": "Move (swiping works too)"
+        },
+        {
+          "key": "Right buttons",
+          "action": "Hit / Make a pitfall"
+        },
+        {
+          "key": "Switch",
+          "action": "Switch between \"Hit\" and \"Pitfall\""
+        }
+      ]
+    }
+  },
+  "GoritaDaidasso3": {
+    "tagline": "Pull rocks with a magnet and block the slimes!",
+    "description": "Gorita has a magnet on his back! Walk away from a rock and it follows you. (You can't push rocks.)\nBlock the path with rocks, dodge the chasing slimes, and head for the shining goal door.\nUse a banana to break the rock in front of you! The mazes get bigger and bigger, and the last one is 101×101. 30 stages in all!",
+    "controls": {
+      "pc": [
+        {
+          "key": "Arrows / WASD",
+          "action": "Gorita walks (hold to keep walking)"
+        },
+        {
+          "key": "Space / X",
+          "action": "Break the rock in front with a banana"
+        },
+        {
+          "key": "R",
+          "action": "Try again"
+        },
+        {
+          "key": "P",
+          "action": "Show / Hide the on-screen arrow buttons"
+        }
+      ],
+      "touch": [
+        {
+          "key": "▲▼◀▶ / Swipe",
+          "action": "Gorita walks"
+        },
+        {
+          "key": "Banana button",
+          "action": "Break the rock in front"
+        }
+      ]
+    }
+  },
+  "GoritaDaidasso4": {
+    "tagline": "Spin the doors and lose the slimes!",
+    "description": "Turn the revolving door (I-shape or L-shape) that Gorita is touching, and the path changes. Lose the slimes chasing you and escape!\nTurn a red door, and every red door on the stage turns with it. A white door turns only by itself.\nYou can also swap doors with the 3 doors you carry (pick white or red). Head for the glowing goal door! 10 stages in all.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Arrow keys / WASD",
+          "action": "Gorita walks"
+        },
+        {
+          "key": "Space / X",
+          "action": "Turn the door you're touching to the right"
+        },
+        {
+          "key": "Z",
+          "action": "Turn to the left"
+        },
+        {
+          "key": "E / C",
+          "action": "Open the door swap panel"
+        },
+        {
+          "key": "R",
+          "action": "Restart"
+        },
+        {
+          "key": "H",
+          "action": "How to play (title)"
+        }
+      ],
+      "touch": [
+        {
+          "key": "D-pad / Swipe",
+          "action": "Gorita walks"
+        },
+        {
+          "key": "Turn right / Turn left",
+          "action": "Turn the door you're touching"
+        },
+        {
+          "key": "Swap",
+          "action": "Swap with a door you carry"
+        }
+      ]
+    }
+  },
+  "CatsWayHome": {
+    "tagline": "Dodge the moving blocks and get the cat home!",
+    "description": "Every time the cat moves 1 square, all blocks of one color move 1 square, following the arrow order (like \"Red, Up\").\nRead the next orders and move so you don't bump into anything. Reach home to clear!\n10 stages in all. There's also a ranking where fewer moves puts you higher.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Arrow keys",
+          "action": "The cat moves 1 square"
+        },
+        {
+          "key": "Space",
+          "action": "Wait (uses 1 move)"
+        },
+        {
+          "key": "R",
+          "action": "Restart"
+        },
+        {
+          "key": "G",
+          "action": "Next stage"
+        },
+        {
+          "key": "K",
+          "action": "Ranking"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Swipe",
+          "action": "The cat moves"
+        },
+        {
+          "key": "D-pad",
+          "action": "The cat moves"
+        },
+        {
+          "key": "Wait",
+          "action": "Stay where you are"
+        }
+      ]
+    }
+  },
+  "Cat'sWayHome2": {
+    "tagline": "Slide the tiles, connect the road, and get the cat home!",
+    "description": "Help the cat in the middle of the board get back home. Home is in one of the 4 corners.\nEach move, choose to \"walk the cat 1 square\" or \"slide 1 tile.\" The slimes get closer every move, so be careful!\nThe board gets bigger: 5×5 → 7×7 → 9×9.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Arrow keys / WASD",
+          "action": "The cat walks"
+        },
+        {
+          "key": "Click",
+          "action": "Slide a tile into the empty space"
+        },
+        {
+          "key": "Enter / Space",
+          "action": "Next"
+        },
+        {
+          "key": "R",
+          "action": "Restart"
+        },
+        {
+          "key": "ESC",
+          "action": "Cancel the tile you picked"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Pick a tile and move it"
+        },
+        {
+          "key": "▲▼◀▶",
+          "action": "The cat walks"
+        }
+      ]
+    }
+  },
+  "迷子ペンギン": {
+    "tagline": "Jump across the floating ice and head home!",
+    "description": "Help the lost penguin get back to its \"home iceberg\" up north!\nJump across the ice floating in the sea. But each piece of ice can only hold so much weight. Too much, and it breaks!\nWatch out for tricky foxes, big waves from walruses, and heavy polar bears... But the seals are friends who help you out of trouble. 10 stages in all, Lost 1 to 10!",
+    "controls": {
+      "pc": [
+        {
+          "key": "Move the mouse",
+          "action": "Aim your jump (red means you can't reach it)"
+        },
+        {
+          "key": "Click",
+          "action": "Jump"
+        },
+        {
+          "key": "Quit",
+          "action": "Back to the title"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Touch and move",
+          "action": "Aim your jump"
+        },
+        {
+          "key": "Let go",
+          "action": "Jump"
+        }
+      ]
+    }
+  },
+  "ColorColor": {
+    "tagline": "Draw lines and paint the squares your color!",
+    "description": "Press and drag on the board to draw a line 5 squares long. Squares the line touches change color!\nColors have a strength order (Yellow ▶ Blue ▶ Green ▶ Red ▶ Yellow). Changed squares eat the colors next to them and make chains (up to 3 chains).\nYou get 10 lines. How many blue squares can you make? If the count is the same, the faster time ranks higher. Take the ranking challenge!",
+    "controls": {
+      "pc": [
+        {
+          "key": "Drag",
+          "action": "Choose the line's direction (a preview shows) → let go to draw"
+        },
+        {
+          "key": "Shift",
+          "action": "Snap the direction to every 15°"
+        },
+        {
+          "key": "Right-click / Esc",
+          "action": "Cancel the line"
+        },
+        {
+          "key": "Enter",
+          "action": "Enter your name for the ranking"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Drag",
+          "action": "Choose the line's direction → let go to draw"
+        },
+        {
+          "key": "Quick tap",
+          "action": "Cancel the line"
+        }
+      ]
+    }
+  },
+  "ClimbClimb": {
+    "tagline": "Move your hands and feet one at a time to reach the top!",
+    "description": "Pick a hold (red, yellow, green, or blue), then use the left hand, right hand, left foot, or right foot button to put that limb on it. Climb to the top to clear!\nThe points for each color (+1 / 0 / -1 / -5) change every time. If you can't reach, it's -1. A total of -7 means game over.\nHolds that disappear, crumbling snow, walls that lean out over you... 10 stages in all. After the goal, you can watch a replay of your climb!",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click",
+          "action": "Pick a hold"
+        },
+        {
+          "key": "Q / E / Z / C",
+          "action": "Put on left hand / right hand / left foot / right foot (buttons work too)"
+        },
+        {
+          "key": "Wheel / W・S / Drag",
+          "action": "Look up and down"
+        },
+        {
+          "key": "V",
+          "action": "Change camera (far, from above, see-through, whole view)"
+        },
+        {
+          "key": "A / D",
+          "action": "Move the start position (until your first move)"
+        },
+        {
+          "key": "Enter / Space",
+          "action": "Start"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Pick a hold / Press a button"
+        },
+        {
+          "key": "Hand & foot buttons",
+          "action": "Put that limb on the hold you picked"
+        },
+        {
+          "key": "Drag up/down",
+          "action": "Look up and down"
+        },
+        {
+          "key": "Pinch",
+          "action": "Zoom the whole view"
+        }
+      ]
+    }
+  },
+  "DonguriSoudatsu": {
+    "tagline": "Catch squirrels with a big basket and take back the acorns!",
+    "description": "In the forest clearing, squirrels are carrying acorns to their nest! Kumata drops a big basket over them to get the acorns back.\nCatch a squirrel holding an acorn, and you get it back. But catch one without an acorn, and it bites you for -1...\nFluffy piles of leaves are squirrels hiding underneath! If too many acorns pile up in the nest, it's game over. 5 stages in all.",
+    "controls": {
+      "pc": [
+        {
+          "key": "WASD / Arrow keys / Drag",
+          "action": "Move Kumata"
+        },
+        {
+          "key": "Space / Right-click",
+          "action": "Drop the basket"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Slide on the screen",
+          "action": "Move Kumata (stick)"
+        },
+        {
+          "key": "Drop button",
+          "action": "Drop the basket"
+        }
+      ]
+    }
+  },
+  "GearBall": {
+    "tagline": "Link the gears and carry the balls to the boxes!",
+    "description": "Welcome to the mystery toy factory! Put gears in the holes and carry the falling balls to the boxes in this physics puzzle.\nLink a white gear to the red or blue power gear, and it starts to turn. Gears that link turn the opposite way.\nSend each ball to the box with the same picture in front! The fewer points you use to clear, the more ★ you get. 25 stages in all.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Drag",
+          "action": "Put a gear in a hole / Move a placed gear"
+        },
+        {
+          "key": "Drag to the right panel",
+          "action": "Remove a gear"
+        },
+        {
+          "key": "Start",
+          "action": "Drop the balls"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Drag / Pick and tap",
+          "action": "Put a gear in a hole"
+        },
+        {
+          "key": "Drag to the panel",
+          "action": "Remove a gear"
+        }
+      ]
+    }
+  },
+  "Sensuikan": {
+    "tagline": "Figure out where the hidden fleet is and sink it with torpedoes!",
+    "description": "You can't see under the sea! Become a submarine captain and fire torpedoes at the squares where the enemy fleet might be.\nSquares you hit glow blue. Each turn, the enemy moves 1 square or changes direction, and even tries to trick you.\nIf an enemy ship reaches your submarine's row, it's game over! 15×15 (normal) and 21×21 (hard), 10 stages each. At the end, watch a replay of how the enemy moved.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click",
+          "action": "Pick squares to fire torpedoes at"
+        },
+        {
+          "key": "Enter / Space / Fire!",
+          "action": "Fire torpedoes"
+        },
+        {
+          "key": "Clear selection",
+          "action": "Cancel all the squares you picked"
+        },
+        {
+          "key": "Marks",
+          "action": "Switch between showing all shot marks / the last 3 shots"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Pick squares to fire torpedoes at"
+        },
+        {
+          "key": "Fire! button",
+          "action": "Fire torpedoes"
+        }
+      ]
+    }
+  },
+  "KumataCook": {
+    "tagline": "Pick ingredients and cooking methods to make the dish that was ordered!",
+    "description": "Little Kumata becomes a cook! Make dishes to match the orders from the shop's cat manager.\nOpen the big fridge and pick ingredients. Then on the counter, cut, mix, grill, boil, deep-fry... Think about the 11 cooking methods and the times, then press \"Done!\"\nYou're scored on ingredients, steps, order, and time. 70 points or more is a pass. 30 dishes in all, in Beginner, Intermediate, and Advanced. If you can't make it, you can see the model answer.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Fridge → Click an ingredient",
+          "action": "Pick ingredients to use (Drag / Wheel to scroll up and down)"
+        },
+        {
+          "key": "Ingredient on the counter → Cooking button",
+          "action": "Cut, grill, boil, and more with the picked ingredient"
+        },
+        {
+          "key": "Done!",
+          "action": "Serve the dish and get a score"
+        },
+        {
+          "key": "Hint / Restart",
+          "action": "When you're stuck"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Pick ingredients / Press buttons"
+        },
+        {
+          "key": "Drag up/down",
+          "action": "Look inside the fridge"
+        }
+      ]
+    }
+  },
+  "GearGear3D": {
+    "tagline": "Build with blocks and roll the balls into the boxes!",
+    "description": "A 3D puzzle in the toy factory! Place blocks inside the 3D frame and carry the balls falling from the funnel above to the box of the same color.\nCubes, triangular prisms, cylinders, spheres, triangular pyramids, rectangular blocks... You can move and rotate the blocks. Marbles, bouncy tennis balls, and heavy iron balls all roll differently!\nTurn the camera and think from above and from the side. Clear with fewer blocks to get 3 ★. 60 stages in all, from Beginner to Super Advanced.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Block on the left → Click where to place it",
+          "action": "Place a block (choose the level with \"Place height\")"
+        },
+        {
+          "key": "Click a block",
+          "action": "Show the move, rotate, and delete buttons (click again to confirm)"
+        },
+        {
+          "key": "Click an arrow",
+          "action": "Move 1 square / Rotate 90 degrees"
+        },
+        {
+          "key": "Drag / Wheel",
+          "action": "Turn the camera / Zoom in"
+        },
+        {
+          "key": "Start",
+          "action": "Drop the balls"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Pick and place blocks / Press arrows"
+        },
+        {
+          "key": "Drag",
+          "action": "Turn the camera"
+        },
+        {
+          "key": "Spread 2 fingers",
+          "action": "Zoom in"
+        }
+      ]
+    }
+  },
+  "KumataPenki": {
+    "tagline": "Remember the target color and make it with R, G, and B!",
+    "description": "Try making colors with Kumata the painter! You only get to see the target color for 2 seconds.\nOnce you've got it memorized, move the bars in order, R (red) → G (green) → B (blue), to make the same color. When you move the bars, Kumata paints with the paint for you.\nA perfect match gets 100 points! You'll learn how the three primary colors of light work while you play.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Start",
+          "action": "The target color shows for 2 seconds, so remember it"
+        },
+        {
+          "key": "Drag the R, G, B bars",
+          "action": "Change the color (starts from white)"
+        },
+        {
+          "key": "OK",
+          "action": "Lock in that color and go on (R → G → B)"
+        },
+        {
+          "key": "Again",
+          "action": "Go to the next color"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Drag a bar",
+          "action": "Change the color"
+        },
+        {
+          "key": "Tap OK",
+          "action": "Go to the next color"
+        }
+      ]
+    }
+  },
+  "KumataMokei": {
+    "tagline": "Put blocks together to build models!",
+    "description": "Customers send orders to Kumata's model shop. A snowman, a rocket, a lighthouse, a castle... 12 orders in all.\nPlace 10 kinds of blocks: sphere, rectangular block, cube, board, triangular pyramid, triangular prism, cylinder, half sphere, cone, and donut. Size goes in 1 mm steps and rotation in 15° steps. Pull a sphere's radius out from the center to make it bigger!\nYou can see the example and the building steps only when you want to. When you're done, you're scored out of 100 on kind, size, place, direction, and how blocks are joined.\nIn Free Build, make any model you like and save it. You can export it as STL, OBJ, GLB, or JSON, so you can use it with 3D printers and 3D software too.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Block on the left → Click the stand",
+          "action": "Place a block (it sticks to faces)"
+        },
+        {
+          "key": "Click / Drag a block",
+          "action": "Pick / Move (click the same spot again for the block behind)"
+        },
+        {
+          "key": "Move, Rotate, Size",
+          "action": "Arrows to move, round arrows to turn 15°, pull the ball to resize"
+        },
+        {
+          "key": "Drag an empty spot / Wheel",
+          "action": "Look around / Zoom"
+        },
+        {
+          "key": "X / F / Ctrl+Z",
+          "action": "See-through / Zoom to it / Undo"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Block → Tap the stand",
+          "action": "Place a block"
+        },
+        {
+          "key": "Tap / Drag a block",
+          "action": "Pick / Move"
+        },
+        {
+          "key": "Arrows, round arrows, ball",
+          "action": "Move, turn 15°, resize"
+        },
+        {
+          "key": "Camera buttons",
+          "action": "Look around, zoom, top view, see-through, zoom to it"
+        }
+      ]
+    }
+  },
+  "Sensuikan3D": {
+    "tagline": "Fire torpedoes from under the sea and protect the floating island!",
+    "description": "\"Submarine vs Big Fleet\" is now 3D! A hidden enemy fleet is closing in on the floating island in the middle. Look down at the sea surface and fire torpedoes at the squares where the enemy might be.\nYou face enemy missiles under the sea! Move your 3-square submarine forward, turn, rise, or dive to dodge them. You won't know where they'll land until they hit...\nAircraft carriers lead fighter planes, and battleships lead cruisers, to form fleets. If you fire torpedoes in lots of directions, their trails will give away your position! From stage 11, fast small ships and cluster bombs that split into 3 appear too! 20 stages in all. At the end, watch a replay of how the enemy moved.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click a square",
+          "action": "Pick squares to fire at → Fire torpedoes"
+        },
+        {
+          "key": "Forward, Back, Turn, Rise, Dive, Stay",
+          "action": "Pick a move to dodge missiles → OK"
+        },
+        {
+          "key": "Click a point under the sea",
+          "action": "Pick where to move"
+        },
+        {
+          "key": "Drag / Wheel",
+          "action": "Turn the underwater view / Zoom in"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Pick squares / Press buttons"
+        },
+        {
+          "key": "Drag",
+          "action": "Turn the underwater view"
+        }
+      ]
+    }
+  },
+  "KumataShuri": {
+    "tagline": "Fix broken pottery like a puzzle!",
+    "description": "Little Kumata runs a pottery repair shop. Customers bring in broken bowls, vases, and jars.\nClick a piece and rotation rings appear. Trace them to turn the piece 45° at a time and line it up. Matching patterns and the shapes of the broken edges are your hints!\nCarry a lined-up piece to the missing spot on the pottery. When it glows green, it sticks. Finish with gold repair to make it sparkle! Beginner (bowls), Intermediate (vases), and Advanced (jars), 30 pieces of pottery in all.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click a piece",
+          "action": "Show the rotation rings (red, green, blue)"
+        },
+        {
+          "key": "Trace a ring / Click an arrow",
+          "action": "Turn it 45° at a time in that direction"
+        },
+        {
+          "key": "Drag a piece",
+          "action": "Kumata carries it. Let go when it glows green over the pottery"
+        },
+        {
+          "key": "Drag the background / Wheel",
+          "action": "Look around / Zoom"
+        },
+        {
+          "key": "Example (−5 points) / Finish",
+          "action": "See it before it broke / Finish the repair"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap a piece",
+          "action": "Show the rotation rings"
+        },
+        {
+          "key": "Trace a ring",
+          "action": "Turn it 45° at a time"
+        },
+        {
+          "key": "Drag a piece",
+          "action": "Carry it to the pottery (let go when it glows green)"
+        },
+        {
+          "key": "◀ ▶ ＋ −",
+          "action": "Look around, zoom"
+        }
+      ]
+    }
+  },
+  "Katazuke": {
+    "tagline": "Pack the blocks into the box with no gaps!",
+    "description": "Tidy up with Kumata! It's a 3D puzzle where you put as many of the blocks scattered on the desk as you can into a clear box.\nWhen you grab a block, time stops, and you move and rotate it with arrows. Let go, and it falls with gravity and stops, just like real blocks. Sticking out over the edge of the box is a no-no!\nUse square, triangle, hexagon, and cylinder boxes, plus the empty spaces in triangular prisms, cylinders, spheres, cones, cups, and rings, to pack more in. Get up to 3 ★ based on how full the box is.\nIn Puzzle Master, make a cube from 3 pointy pieces, put a cup inside a cup, slide a stick through a ring... Find ways to fit different shapes together! 30 stages in all.",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click a block",
+          "action": "Grab it (time stops)"
+        },
+        {
+          "key": "Click an arrow",
+          "action": "Move 1 step / Rotate 90 degrees"
+        },
+        {
+          "key": "Click again / Space",
+          "action": "Place it here → it falls with gravity"
+        },
+        {
+          "key": "Drag a block",
+          "action": "Carry it over the box and let go to drop it (Wheel to rotate)"
+        },
+        {
+          "key": "Drag / Wheel",
+          "action": "Turn the camera / Zoom in"
+        },
+        {
+          "key": "Undo (Ctrl+Z) / All back to the desk",
+          "action": "Go back 1 step / Start over"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Grab a block / Press arrows"
+        },
+        {
+          "key": "Drag a block",
+          "action": "Carry it to the box and drop it"
+        },
+        {
+          "key": "Drag an empty spot",
+          "action": "Turn the camera"
+        },
+        {
+          "key": "Spread 2 fingers",
+          "action": "Zoom in"
+        }
+      ]
+    }
+  },
+  "PuniPuni": {
+    "tagline": "Puni-puni the jellyfish's big adventure under the sea!",
+    "description": "To get back the \"Shell of Light,\" Puni-puni the jellyfish sets off for the bottom of the sea!\nStretch your tentacles to zap enemies and bubbles. Jump again in the middle of a jump to float softly. Take a rock into your body to block attacks!\nA boss waits at the end of each stage. Each time you beat one, you get a new power: glowing, rock throwing, jet swimming, charged zap, bubble shield, and tentacle of light.\n7 stages in all: Coral Forest, Rocky Sea, Seaweed Maze, Sunken Ship Sea, Deep Sea Valley, Undersea Volcano, and Dark Undersea Castle.",
+    "controls": {
+      "pc": [
+        {
+          "key": "A / D (← →)",
+          "action": "Walk (Shift to run)"
+        },
+        {
+          "key": "W (↑)",
+          "action": "Jump / Press again during a jump to float"
+        },
+        {
+          "key": "Space / Click",
+          "action": "Zap with your tentacles (hold for a charged zap)"
+        },
+        {
+          "key": "Q",
+          "action": "Switch between crawling and floating"
+        },
+        {
+          "key": "E / R / F",
+          "action": "Take in a rock / Throw a rock / Jet"
+        },
+        {
+          "key": "Esc / P",
+          "action": "Pause"
+        }
+      ],
+      "touch": [
+        {
+          "key": "On-screen buttons",
+          "action": "Move, jump, zap, rock, jet"
+        },
+        {
+          "key": "Tap",
+          "action": "Zap that spot with your tentacles"
+        }
+      ]
+    }
+  }
+};

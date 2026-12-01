@@ -7,8 +7,8 @@
 
   if (!game) {
     $("#detail").innerHTML = `
-      <a class="back" href="index.html">← ゲーム いちらんに もどる</a>
-      <div class="empty" style="margin-top:20px">ゲームが みつからなかったよ…🐻</div>`;
+      <a class="back" href="index.html">${L("← ゲーム いちらんに もどる", "← Back to the game list")}</a>
+      <div class="empty" style="margin-top:20px">${L("ゲームが みつからなかったよ…🐻", "Game not found…🐻")}</div>`;
     return;
   }
 
@@ -26,7 +26,7 @@
   }
 
   // ---------- 説明 ----------
-  $("#g-desc").innerHTML = (game.description || "せつめいは じゅんびちゅう…")
+  $("#g-desc").innerHTML = (game.description || L("せつめいは じゅんびちゅう…", "Description coming soon…"))
     .split("\n").map(line => `<p style="margin:0 0 8px">${esc(line)}</p>`).join("");
 
   // ---------- プレイ画面 ----------
@@ -82,8 +82,8 @@
     fitFrame(stage.querySelector("iframe"));
     scrollToStage();
     tools.innerHTML = `
-      <button class="btn yellow" id="btn-fs">⛶ ぜんがめん</button>
-      <a class="btn" href="${esc(webgl)}" target="_blank" rel="noopener">↗ べつのタブで ひらく</a>`;
+      <button class="btn yellow" id="btn-fs">⛶ ${L("ぜんがめん", "Fullscreen")}</button>
+      <a class="btn" href="${esc(webgl)}" target="_blank" rel="noopener">↗ ${L("べつのタブで ひらく", "Open in a new tab")}</a>`;
     $("#btn-fs").addEventListener("click", () => {
       // iPhone は要素の全画面に対応していないので、べつタブで開く
       if (stage.requestFullscreen) stage.requestFullscreen();
@@ -96,7 +96,7 @@
     cover.innerHTML = `
       <div>
         ${coverIcon}
-        <button class="btn yellow big" id="btn-start">▶ ブラウザで あそぶ</button>
+        <button class="btn yellow big" id="btn-start">▶ ${L("ブラウザで あそぶ", "Play in your browser")}</button>
       </div>`;
     $("#btn-start").addEventListener("click", startGame);
   } else {
@@ -104,45 +104,49 @@
       <div>
         ${coverIcon}
         <div style="font-weight:800;font-size:1.2rem;text-shadow:2px 2px 0 rgba(0,0,0,.3)">
-          ${game.apk ? "このゲームは Android アプリで あそべるよ!" : "ブラウザばんは じゅんびちゅう!"}
+          ${game.apk ? L("このゲームは Android アプリで あそべるよ!", "You can play this game with the Android app!") : L("ブラウザばんは じゅんびちゅう!", "The browser version is coming soon!")}
         </div>
       </div>`;
   }
 
   // ---------- あそぶ / ダウンロード ----------
   const get = $("#get-panel");
-  let html = `<h2 style="justify-content:center">🚀 あそびかた</h2>
-    <div class="device">いまの たんまつ:${DEVICE.name}</div>`;
+  let html = `<h2 style="justify-content:center">🚀 ${L("あそびかた", "How to get it")}</h2>
+    <div class="device">${L("いまの たんまつ:", "Your device: ")}${DEVICE.name}</div>`;
 
   const playBtn = webgl
-    ?`<button class="btn play big" data-start>▶ ブラウザで あそぶ</button>`
-    : `<button class="btn big" disabled>ブラウザばん じゅんびちゅう</button>`;
+    ?`<button class="btn play big" data-start>▶ ${L("ブラウザで あそぶ", "Play in your browser")}</button>`
+    : `<button class="btn big" disabled>${L("ブラウザばん じゅんびちゅう", "Browser version coming soon")}</button>`;
   const apkBtn = game.googlePlay
-    ? `<a class="btn green big" href="${esc(game.googlePlay)}" target="_blank" rel="noopener">🤖 Google Play で ダウンロード</a>`
+    ? `<a class="btn green big" href="${esc(game.googlePlay)}" target="_blank" rel="noopener">🤖 ${L("Google Play で ダウンロード", "Get it on Google Play")}</a>`
     : game.apk
-    ? `<a class="btn green big" href="${esc(game.apk)}" download>🤖 APK を ダウンロード</a>`
-    : `<button class="btn big" disabled>Android ばん じゅんびちゅう</button>`;
+    ? `<a class="btn green big" href="${esc(game.apk)}" download>🤖 ${L("APK を ダウンロード", "Download the APK")}</a>`
+    : `<button class="btn big" disabled>${L("Android ばん じゅんびちゅう", "Android version coming soon")}</button>`;
 
   if (DEVICE.android) {
     html += apkBtn + playBtn;
   } else if (DEVICE.ios) {
-    html += playBtn + `<p class="note">※ iPhone / iPad は ブラウザで あそべるよ。</p>`;
+    html += playBtn + `<p class="note">${L("※ iPhone / iPad は ブラウザで あそべるよ。", "* On iPhone / iPad, play in the browser.")}</p>`;
   } else {
     html += playBtn + (game.apk || game.googlePlay ? apkBtn.replace(" big", "") : "");
   }
 
   // YouTube ショート動画(どの たんまつでも 出す)
-  if (game.youtube) html += `<a class="btn yt" href="${esc(game.youtube)}" target="_blank" rel="noopener" data-yt>🎬 どうがを 見る</a>`;
+  if (game.youtube) html += `<a class="btn yt" href="${esc(game.youtube)}" target="_blank" rel="noopener" data-yt>🎬 ${L("どうがを 見る", "Watch the video")}</a>`;
 
   if (game.apk && !game.googlePlay && !DEVICE.ios) {
     html += `
       <details class="apk-help" style="text-align:left;margin-top:6px">
-        <summary>APK の インストール ほうほう</summary>
-        <ol>
+        <summary>${L("APK の インストール ほうほう", "How to install the APK")}</summary>
+        <ol>${L(`
           <li>Android で「APK を ダウンロード」を おす</li>
           <li>ダウンロードした ファイルを ひらく</li>
           <li>「この提供元のアプリを許可」を オンにする</li>
-          <li>「インストール」を おして かんりょう!</li>
+          <li>「インストール」を おして かんりょう!</li>`, `
+          <li>On Android, tap "Download the APK"</li>
+          <li>Open the downloaded file</li>
+          <li>Turn on "Allow from this source"</li>
+          <li>Tap "Install" and you're done!</li>`)}
         </ol>
       </details>`;
   }
@@ -162,7 +166,7 @@
   const thumbs = $("#shots-thumbs");
   if (shots.length) {
     const show = i => {
-      main.innerHTML = `<img src="${esc(shots[i])}" alt="スクリーンショット ${i + 1}">`;
+      main.innerHTML = `<img src="${esc(shots[i])}" alt="${L("スクリーンショット", "Screenshot")} ${i + 1}">`;
       thumbs.querySelectorAll("button").forEach((b, j) => b.classList.toggle("active", i === j));
     };
     thumbs.innerHTML = shots.map((s, i) => `<button><img src="${esc(s)}" alt=""></button>`).join("");
@@ -178,7 +182,7 @@
   const controls = game.controls || {};
   const modes = [
     { key: "pc", label: "🖱️ PC" },
-    { key: "touch", label: "👆 スマホ" },
+    { key: "touch", label: L("👆 スマホ", "👆 Phone") },
   ].filter(m => (controls[m.key] || []).length);
   const sw = $("#controls-switch");
   const list = $("#controls-list");
@@ -195,21 +199,21 @@
     const first = (DEVICE.mobile && controls.touch?.length) ? "touch" : modes[0].key;
     showControls(first);
   } else {
-    list.innerHTML = `<li>そうさ せつめいは じゅんびちゅう…</li>`;
+    list.innerHTML = `<li>${L("そうさ せつめいは じゅんびちゅう…", "Controls coming soon…")}</li>`;
   }
 
   // ---------- 情報 ----------
   const rows = [
-    ["カテゴリ", `${cat.icon} ${cat.label}` + (game.subject ? `(${game.subject})` : "")],
-    ["たいしょう", game.age || "だれでも"],
-    ["プレイ人数", game.players || "1人"],
-    ["あそべる たんまつ", [webgl && "ブラウザ(PC・iPhone)", game.apk && "Android"].filter(Boolean).join(" / ") || "じゅんびちゅう"],
-    ["こうしん日", game.updated || "-"],
+    [L("カテゴリ", "Category"), `${cat.icon} ${cat.label}` + (game.subject ? L(`(${game.subject})`, ` (${game.subject})`) : "")],
+    [L("たいしょう", "Ages"), game.age || L("だれでも", "Everyone")],
+    [L("プレイ人数", "Players"), game.players || L("1人", "1 player")],
+    [L("あそべる たんまつ", "Devices"), [webgl && L("ブラウザ(PC・iPhone)", "Browser (PC / iPhone)"), game.apk && "Android"].filter(Boolean).join(" / ") || L("じゅんびちゅう", "Coming soon")],
+    [L("こうしん日", "Updated"), game.updated || "-"],
   ];
   const statRows = [];
   if (counter && counter.enabled) {
-    if (webgl) statRows.push(["plays", "あそばれた かいすう"]);
-    if (game.apk) statRows.push(["downloads", "ダウンロード かいすう"]);
+    if (webgl) statRows.push(["plays", L("あそばれた かいすう", "Times played")]);
+    if (game.apk) statRows.push(["downloads", L("ダウンロード かいすう", "Downloads")]);
   }
   $("#info-table").innerHTML =
     rows.map(([k, v]) => `<tr><th>${esc(k)}</th><td>${esc(v)}</td></tr>`).join("") +
@@ -218,7 +222,7 @@
   function setStat(key, n) {
     if (n == null) return;
     const td = document.querySelector(`#info-table [data-stat="${key}"]`);
-    if (td) td.textContent = `${counter.fmt(n)} かい`;
+    if (td) td.textContent = L(`${counter.fmt(n)} かい`, `${counter.fmt(n)}`);
   }
   if (statRows.length) {
     counter.getAll().then(all => {

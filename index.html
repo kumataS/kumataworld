@@ -22,7 +22,7 @@
   })();
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>kumataWorld! | 無料で遊べる 学べるゲーム・パズルゲーム</title>
+  <title data-en="kumataWorld! | Free learning games and puzzle games">kumataWorld! | 無料で遊べる 学べるゲーム・パズルゲーム</title>
   <meta name="description" content="都道府県クイズ、世界の国当てクイズ、計算パズル、図形パズルなどの学べるゲームと、アクション・パズル・対戦ゲームが無料で遊べるサイト。PC・iPhoneはブラウザで、Androidはアプリで。小学生の家庭学習にも。">
   <meta name="google-site-verification" content="cg8msx06gP37UjlE3sDzzcvdYdXqJ7tLXpTShqQaCmg" />
   <link rel="canonical" href="https://kumatas.github.io/kumataworld/">
@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=M+PLUS+Rounded+1c:wght@500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=61">
+  <link rel="stylesheet" href="css/style.css?v=78">
 </head>
 <body>
 
@@ -41,9 +41,9 @@
         <span class="logo-text">kumata<span class="w">World</span><span class="bang">!</span></span>
       </a>
       <nav class="nav">
-        <a class="home" href="index.html">ホーム</a>
-        <a class="edu" href="#edu">まなぶ</a>
-        <a class="play" href="#play">あそぶ</a>
+        <a class="home" href="index.html" data-en="Home">ホーム</a>
+        <a class="edu" href="#edu" data-en="Learn">まなぶ</a>
+        <a class="play" href="#play" data-en="Play">あそぶ</a>
       </nav>
     </div>
   </header>
@@ -51,21 +51,21 @@
   <section class="hero">
     <div class="wrap">
       <div>
-        <div class="bubble">やあ!ぼく kumata だよ!</div>
+        <div class="bubble" data-en="Hi! I'm kumata!">やあ!ぼく kumata だよ!</div>
         <h1>kumata<span class="w">World</span><span class="bang">!</span></h1>
-        <p class="lead">まなべる ゲームも、あそべる ゲームも、ぜんぶ ここに!<br>
+        <p class="lead" data-en="Games to learn with and games to play — all right here!<br>Play in the browser on PC and iPhone, or with the app on Android.">まなべる ゲームも、あそべる ゲームも、ぜんぶ ここに!<br>
           PC・iPhone なら ブラウザで、Android なら アプリで あそべるよ。</p>
         <div class="hero-buttons">
-          <a class="btn edu big" href="#edu">📚 まなぶ ゲーム</a>
-          <a class="btn play big" href="#play">🎮 あそぶ ゲーム</a>
+          <a class="btn edu big" href="#edu" data-en="📚 Learning games">📚 まなぶ ゲーム</a>
+          <a class="btn play big" href="#play" data-en="🎮 Fun games">🎮 あそぶ ゲーム</a>
         </div>
-        <div class="visit-counter" id="visit-counter" hidden>
+        <div class="visit-counter" id="visit-counter" hidden data-en="👀 Visits so far: <b>0</b>">
           👀 これまでの ほうもん <b>0</b> かい
         </div>
       </div>
       <div class="hero-bear">
         <div class="blob"></div>
-        <img src="assets/kumata.png" alt="手をふる kumata">
+        <img src="assets/kumata.png" alt="手をふる kumata" data-en-alt="kumata waving">
         <span class="deco d1">⭐</span>
         <span class="deco d2">🎈</span>
         <span class="deco d3">✨</span>
@@ -75,15 +75,15 @@
 
   <main class="wrap">
     <div class="tabs" role="tablist">
-      <button class="tab active" data-filter="all">ぜんぶ</button>
-      <button class="tab" data-filter="edu">📚 まなぶ</button>
-      <button class="tab" data-filter="play">🎮 あそぶ</button>
+      <button class="tab active" data-filter="all" data-en="All">ぜんぶ</button>
+      <button class="tab" data-filter="edu" data-en="📚 Learn">📚 まなぶ</button>
+      <button class="tab" data-filter="play" data-en="🎮 Play">🎮 あそぶ</button>
     </div>
 
     <section class="section edu" id="edu" data-cat="edu">
       <div class="section-head">
         <div class="section-icon">📚</div>
-        <h2>まなぶ ゲーム<small>あそびながら かしこくなろう!</small></h2>
+        <h2 data-en="Learning Games<small>Get smarter while you play!</small>">まなぶ ゲーム<small>あそびながら かしこくなろう!</small></h2>
         <span class="section-count" data-count="edu">0 こ</span>
       </div>
       <div class="grid" data-grid="edu"></div>
@@ -92,7 +92,7 @@
     <section class="section play" id="play" data-cat="play">
       <div class="section-head">
         <div class="section-icon">🎮</div>
-        <h2>あそぶ ゲーム<small>おもいっきり たのしもう!</small></h2>
+        <h2 data-en="Fun Games<small>Play and have a blast!</small>">あそぶ ゲーム<small>おもいっきり たのしもう!</small></h2>
         <span class="section-count" data-count="play">0 こ</span>
       </div>
       <div class="grid" data-grid="play"></div>
@@ -104,12 +104,14 @@
     <div>© <span id="year"></span> kumataWorld!</div>
   </footer>
 
-  <script src="js/games.js?v=77"></script>
-  <script src="js/common.js?v=61"></script>
-  <script src="js/counter-config.js?v=61"></script>
-  <script src="js/counter.js?v=61"></script>
-  <script src="js/reviews.js?v=61"></script>
-  <script src="js/index.js?v=61"></script>
-  <script src="js/video-modal.js?v=61"></script>
+  <script src="js/games.js?v=78"></script>
+  <script src="js/games-en.js?v=78"></script>
+  <script src="js/i18n.js?v=78"></script>
+  <script src="js/common.js?v=78"></script>
+  <script src="js/counter-config.js?v=78"></script>
+  <script src="js/counter.js?v=78"></script>
+  <script src="js/reviews.js?v=78"></script>
+  <script src="js/index.js?v=78"></script>
+  <script src="js/video-modal.js?v=78"></script>
 </body>
 </html>

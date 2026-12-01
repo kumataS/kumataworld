@@ -75,18 +75,18 @@
   // ---------- 書きこみの チェック ----------
   const NG_WORDS = ["死ね", "しね", "シネ", "氏ね", "殺す", "ころす", "コロス", "消えろ", "きえろ", "キエロ"];
   function check({ name, text, rating }) {
-    if (!name) return "ニックネームを 書いてね";
-    if (!text) return "かんそうを 書いてね";
-    if (!(rating >= 1 && rating <= 5)) return "★の 数を えらんでね";
-    if (name.length > LIMITS.name) return `ニックネームは ${LIMITS.name}文字 までだよ`;
-    if (text.length > LIMITS.text) return `かんそうは ${LIMITS.text}文字 までだよ`;
+    if (!name) return L("ニックネームを 書いてね", "Please write a nickname");
+    if (!text) return L("かんそうを 書いてね", "Please write your review");
+    if (!(rating >= 1 && rating <= 5)) return L("★の 数を えらんでね", "Please choose how many ★");
+    if (name.length > LIMITS.name) return L(`ニックネームは ${LIMITS.name}文字 までだよ`, `Nicknames can be up to ${LIMITS.name} characters`);
+    if (text.length > LIMITS.text) return L(`かんそうは ${LIMITS.text}文字 までだよ`, `Reviews can be up to ${LIMITS.text} characters`);
     const all = `${name} ${text}`;
     const plain = all.normalize("NFKC");
-    if (NG_WORDS.some(w => plain.includes(w))) return "人が いやな 気もちに なる ことばは 書けないよ";
-    if (/https?:|www\./i.test(plain)) return "URL(ホームページの アドレス)は 書けないよ";
-    if (/[\w.+-]+@[\w-]+\.[\w.]+/.test(plain)) return "メールアドレスは 書けないよ";
+    if (NG_WORDS.some(w => plain.includes(w))) return L("人が いやな 気もちに なる ことばは 書けないよ", "You can't write words that hurt people");
+    if (/https?:|www\./i.test(plain)) return L("URL(ホームページの アドレス)は 書けないよ", "You can't write URLs (web addresses)");
+    if (/[\w.+-]+@[\w-]+\.[\w.]+/.test(plain)) return L("メールアドレスは 書けないよ", "You can't write email addresses");
     if (/\d{2,4}[-‐ー−\s]?\d{2,4}[-‐ー−\s]?\d{3,4}/.test(plain) && plain.replace(/\D/g, "").length >= 10)
-      return "電話番号は 書けないよ";
+      return L("電話番号は 書けないよ", "You can't write phone numbers");
     return null;
   }
 
@@ -107,8 +107,8 @@
     const err = check(entry);
     if (err) throw new Error(err);
     const wait = cooldownLeft(id);
-    if (wait > 0) throw new Error(`つづけて 書くときは あと ${Math.ceil(wait / 1000)}びょう まってね`);
-    if (mode === "off") throw new Error("いまは 書きこめないよ");
+    if (wait > 0) throw new Error(L(`つづけて 書くときは あと ${Math.ceil(wait / 1000)}びょう まってね`, `Please wait ${Math.ceil(wait / 1000)} more seconds before posting again`));
+    if (mode === "off") throw new Error(L("いまは 書きこめないよ", "You can't post right now"));
 
     let key;
     if (mode === "test") {
@@ -127,7 +127,7 @@
         key = res && res.name;
       } catch (e) {
         console.warn("[reviews] かきこみ しっぱい", e);
-        throw new Error("書きこめなかったよ… すこし たってから もう一度 ためしてね");
+        throw new Error(L("書きこめなかったよ… すこし たってから もう一度 ためしてね", "Couldn't post… please try again in a little while"));
       }
     }
     try { localStorage.setItem(`kumata-review-last-${id}`, String(Date.now())); } catch (e) { /* OK */ }

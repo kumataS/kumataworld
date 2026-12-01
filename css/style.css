@@ -533,3 +533,28 @@ html.yt-modal-lock, html.yt-modal-lock body { overflow: hidden; }
 
 /* どうがボタン(詳細・ダウンロード画面) */
 .btn.yt { background: #ff0033; color: #fff; }
+
+/* ---------- 言語の 切りかえ(English / 日本語) ---------- */
+.lang-switch {
+  display: inline-flex; align-items: center; margin-left: 4px;
+  background: var(--bear-dark); border-radius: 999px; padding: 3px; gap: 2px;
+  box-shadow: 0 3px 0 rgba(0,0,0,.18);
+}
+.lang-switch button {
+  border: 0; cursor: pointer; font: inherit; font-weight: 800; font-size: 0.85rem;
+  padding: 4px 10px; border-radius: 999px;
+  background: transparent; color: var(--cream);
+}
+.lang-switch button.on { background: var(--yellow); color: var(--bear-dark); cursor: default; }
+.lang-switch button:not(.on):hover { background: rgba(255,255,255,.15); }
+.lang-switch .short { display: none; }
+@media (max-width: 560px) {
+  .lang-switch { margin-left: 0; }
+  .lang-switch button { padding: 3px 8px; font-size: 0.78rem; }
+  .lang-switch .full { display: none; }
+  .lang-switch .short { display: inline; }
+  .nav { gap: 6px; }
+}
+@media (max-width: 420px) {
+  .site-header .logo-text { display: none; }
+}

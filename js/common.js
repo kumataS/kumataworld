@@ -1,7 +1,7 @@
 // 共通の便利関数
 const CATEGORIES = {
-  edu:  { label: "まなぶ", icon: "📚" },
-  play: { label: "あそぶ", icon: "🎮" },
+  edu:  { label: L("まなぶ", "Learn"), icon: "📚" },
+  play: { label: L("あそぶ", "Play"), icon: "🎮" },
 };
 
 // 端末の判定
@@ -124,8 +124,9 @@ function setCanonical(url) {
 function applyGameSeo(game) {
   const seo = game.seo || {};
   const url = `${SITE_URL}game.html?id=${encodeURIComponent(game.id)}`;
-  const desc = seo.description || game.tagline || "";
-  document.title = `${seo.title || game.title} | kumataWorld!`;
+  const en = window.LANG === "en";
+  const desc = (en ? game.tagline : seo.description || game.tagline) || "";
+  document.title = `${(en ? "" : seo.title) || game.title} | kumataWorld!`;
   setMeta("description", desc);
   setCanonical(url);
 
@@ -137,7 +138,7 @@ function applyGameSeo(game) {
     name: game.title,
     description: desc,
     url,
-    inLanguage: "ja",
+    inLanguage: en ? "en" : "ja",
     genre: game.category === "edu" ? ["Educational", "Puzzle"] : ["Casual"],
     gamePlatform: platforms,
     applicationCategory: "Game",

@@ -6,8 +6,8 @@
 
   if (!game || !webgl) {
     stage.innerHTML = `<div class="empty" style="margin:20px">${game
-      ? `「${esc(game.title)}」の ブラウザばんは じゅんびちゅう…🐻<br><a class="btn" style="margin-top:12px" href="game.html?id=${encodeURIComponent(game.id)}">せつめいページへ</a>`
-      : "ゲームが みつからなかったよ…🐻"}</div>`;
+      ? `${L(`「${esc(game.title)}」の ブラウザばんは じゅんびちゅう…🐻`, `The browser version of "${esc(game.title)}" is coming soon…🐻`)}<br><a class="btn" style="margin-top:12px" href="game.html?id=${encodeURIComponent(game.id)}">${L("せつめいページへ", "Go to the game page")}</a>`
+      : L("ゲームが みつからなかったよ…🐻", "Game not found…🐻")}</div>`;
     return;
   }
 

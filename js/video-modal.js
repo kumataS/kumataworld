@@ -52,10 +52,10 @@
     modal.className = "yt-modal";
     modal.setAttribute("role", "dialog");
     modal.setAttribute("aria-modal", "true");
-    modal.setAttribute("aria-label", "どうが");
+    modal.setAttribute("aria-label", L("どうが", "Video"));
     modal.innerHTML = `
       <div class="yt-modal-box">
-        <button type="button" class="yt-modal-close" aria-label="とじる">×</button>
+        <button type="button" class="yt-modal-close" aria-label="${L("とじる", "Close")}">×</button>
         <div class="yt-modal-frame"><div id="yt-modal-player"></div></div>
       </div>`;
     document.body.appendChild(modal);
@@ -103,9 +103,9 @@
     player = null;
     box.innerHTML = `
       <div class="yt-modal-fallback">
-        <p>この どうがは ここでは 見られないよ…🐻</p>
-        <a class="btn yt-modal-open" href="${url.replace(/"/g, "&quot;")}" target="_blank" rel="noopener">▶ YouTube で 見る</a>
-        <p class="yt-modal-note">(YouTube が ひらきます。見おわったら この ページに もどってきてね)</p>
+        <p>${L("この どうがは ここでは 見られないよ…🐻", "This video can't be played here…🐻")}</p>
+        <a class="btn yt-modal-open" href="${url.replace(/"/g, "&quot;")}" target="_blank" rel="noopener">▶ ${L("YouTube で 見る", "Watch on YouTube")}</a>
+        <p class="yt-modal-note">${L("(YouTube が ひらきます。見おわったら この ページに もどってきてね)", "(YouTube will open. Come back to this page when you're done!)")}</p>
       </div>`;
     box.querySelector(".yt-modal-open").addEventListener("click", () => setTimeout(close, 300));
   }
