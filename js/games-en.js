@@ -1316,6 +1316,23 @@ window.KUMATA_GAMES_EN = {
       ]
     }
   },
+  "MofuMofuShogi": {
+    "title": "Fluffy Shogi",
+    "tagline": "Real shogi with fluffy animal pieces!",
+    "description": "Real 9x9 shogi where fluffy animals are the pieces!\nWhen you move a piece, a 3D animal pops out and travels to the square in its own way. The lion, tiger and wolf bite, the gorilla punches, the falcon and penguin peck, and the rabbit jumps on top to capture.\nDrop a captured piece and the animal appears from a puff of smoke. Promoted pieces wear a crown!\nPlay against the AI from Level 1 (for learning how pieces move) to Level 5 (a strong AI that reads ahead). Includes undo, replay from the start, and animation speed x1 to x3.\nKing = Lion, Rook = Dragon, Bishop = Tiger, Gold = Gorilla, Silver = Wolf, Knight = Rabbit, Lance = Falcon, Pawn = Penguin",
+    "controls": {
+      "pc": [
+        { "key": "Click", "action": "Select a piece, then click a highlighted square to move" },
+        { "key": "Piece on the stand", "action": "Click it, then click a square to drop it" },
+        { "key": "Promote / Don't promote", "action": "Choose when promotion is possible" },
+        { "key": "On-screen buttons", "action": "Replay, Undo, Resign, Quit, Speed x1-x3" }
+      ],
+      "touch": [
+        { "key": "Tap", "action": "Select a piece, then tap a highlighted square / drop from the stand" },
+        { "key": "On-screen buttons", "action": "Replay, Undo, Resign, Quit, Speed x1-x3" }
+      ]
+    }
+  },
   "PuniPuni": {
     "title": "Puni-puni's Adventure",
     "tagline": "Puni-puni the jellyfish's big adventure under the sea!",
