@@ -1209,6 +1209,7 @@ window.KUMATA_GAMES = [
 " +
       "BGM：こんとどうふぇ HiLi",
     emoji: "🦁", color: "#e8a24a",
+    youtube: "https://youtube.com/shorts/iSnjCtJjEmw",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
