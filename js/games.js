@@ -1281,6 +1281,7 @@ window.KUMATA_GAMES = [
       "中学 1800語・高校 2200語・TOEIC 2000語、全150面 6000語。どのコースも レベル1から すぐ 遊べて、クリア後は その面の 単語一覧で ふり返れるよ。\n" +
       "音楽：魔王魂",
     emoji: "🔤", color: "#2f8fe0",
+    youtube: "https://youtube.com/shorts/iHQqcOFjzR4",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg"],
     controls: {
       pc: [
