@@ -1243,6 +1243,7 @@ window.KUMATA_GAMES = [
       "音楽：魔王魂",
     emoji: "💧", color: "#3a9ae8",
     apk: APK_RELEASE + "KumataSuiro.apk",
+    youtube: "https://youtube.com/shorts/UKF5wG9-Ygg",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg"],
     controls: {
       pc: [
