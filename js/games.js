@@ -1208,6 +1208,7 @@ window.KUMATA_GAMES = [
       "王=ライオン 飛=龍 角=トラ 金=ゴリラ 銀=オオカミ 桂=ウサギ 香=ハヤブサ 歩=ペンギン\n" +
       "BGM：こんとどうふぇ HiLi",
     emoji: "🦁", color: "#e8a24a",
+    apk: APK_RELEASE + "MofuMofuShogi.apk",
     youtube: "https://youtube.com/shorts/iSnjCtJjEmw",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
