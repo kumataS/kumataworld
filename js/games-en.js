@@ -1316,6 +1316,27 @@ window.KUMATA_GAMES_EN = {
       ]
     }
   },
+  "KumataSuiro": {
+    "title": "Kumata's Waterways",
+    "tagline": "Move blocks and guide the water to the goal!",
+    "description": "Build waterways with Kumata! Move grass blocks to make a path, and guide the water pouring from the sources all the way to the goal flag in this 3D puzzle.\nWater flows from high places to low places. It turns into waterfalls at steps, gathers in hollows, and spills over the edges...\nEach stage gives you a set number of moves before the water starts. When you use them up, the water begins to flow. You can still move blocks freely while it flows, so plug the leaks quickly!\nEarn up to 3 stars for how much water reaches the goal. The result screen shows on the board where the water leaked and where it pooled. 30 stages in Beginner, Intermediate and Advanced.\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "Click", "action": "Select a grass block" },
+        { "key": "Arrows / WASD", "action": "Move it one square (red = left/right, blue = forward/back)" },
+        { "key": "Q / E", "action": "Move it up / down (green arrows)" },
+        { "key": "Enter / Space", "action": "Start the water" },
+        { "key": "Z", "action": "Undo one move (before the water starts)" },
+        { "key": "Drag / Wheel", "action": "Rotate the view / Zoom" }
+      ],
+      "touch": [
+        { "key": "Tap", "action": "Select a grass block" },
+        { "key": "Arrow buttons (bottom right)", "action": "Move it one square (also up / down)" },
+        { "key": "Drag / Pinch", "action": "Rotate the view / Zoom" },
+        { "key": "On-screen buttons", "action": "Start the water, Undo, Speed" }
+      ]
+    }
+  },
   "MofuMofuShogi": {
     "title": "Fluffy Shogi",
     "tagline": "Real shogi with fluffy animal pieces!",
