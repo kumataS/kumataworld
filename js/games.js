@@ -1242,6 +1242,7 @@ window.KUMATA_GAMES = [
       "ゴールに 届いた 水の 量で ★3つ。結果画面では どこから 水漏れしたか、どこに 水たまりが できたかが 盤の 上に 出るよ。初級・中級・上級 あわせて 30 ステージ。\n" +
       "音楽：魔王魂",
     emoji: "💧", color: "#3a9ae8",
+    apk: APK_RELEASE + "KumataSuiro.apk",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg"],
     controls: {
       pc: [
