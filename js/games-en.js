@@ -1316,6 +1316,27 @@ window.KUMATA_GAMES_EN = {
       ]
     }
   },
+  "KumataEigo": {
+    "title": "Kumata's English School",
+    "tagline": "Reveal letters with the ball and match English to Japanese!",
+    "description": "Fly the fighter piloted by Kumata through a maze of English word blocks! Each block starts hidden as \"?\", and every ball hit reveals one more letter.\nPick an English block (blue frame) and a Japanese block (orange frame). If they match, both vanish and the path opens. Pick wrong and their letters hide again!\nBlue blocks add a ball, light-green blocks speed the ball up, and red blocks give you a reflector you can place anywhere. Catchers grab balls that fall behind you, so shoot them with your beam. Turrets and drones fall to the beam too.\nBosses wait at the end of each section. Match their English word parts with the Japanese words to break them, then finish off the opened core!\nJunior high 1,800 words, high school 2,200 words and TOEIC 2,000 words: 150 levels and 6,000 words in all. Every course can be started from level 1, and after a clear you can review that level's word list.\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "WASD / Arrows", "action": "Move" },
+        { "key": "Shift / X / Right-click", "action": "Launch the ball" },
+        { "key": "Space", "action": "Beam (shoots enemies)" },
+        { "key": "Click", "action": "Select a block (English <-> Japanese)" },
+        { "key": "Tab -> Enter", "action": "Select a block with the keyboard" },
+        { "key": "Esc / P", "action": "Pause" }
+      ],
+      "touch": [
+        { "key": "Arrow buttons", "action": "Move" },
+        { "key": "Ball button", "action": "Launch the ball" },
+        { "key": "Beam button", "action": "Beam (shoots enemies)" },
+        { "key": "Tap a block", "action": "Select it (English <-> Japanese)" }
+      ]
+    }
+  },
   "KumataSuiro": {
     "title": "Kumata's Waterways",
     "tagline": "Move blocks and guide the water to the goal!",
