@@ -1316,6 +1316,27 @@ window.KUMATA_GAMES_EN = {
       ]
     }
   },
+  "KumataShokuju": {
+    "title": "Kumata's Forest Planting",
+    "tagline": "Move hexagon panels and grow a bigger forest than the AI!",
+    "description": "Grow a forest with Kumata! Each hexagon panel is split into 6 triangles, and each triangle grows one of six trees: red pine, alder, walnut, willow, birch or konara oak.\nYou (blue) and the AI (red) have 3 panels each, and all 6 panels always form one cluster. Each turn, move or rotate one of your panels and plant up to one seed.\nNeighboring trees have affinities: a ◎ doubles growth, while an × stops it completely! You can even stick a walnut next to your rival's panel to slow it down.\nWhen trees of the same kind cluster together, disease breaks out and slowly eats away at the forest... and in winter, trees without a protector may wither.\nA roulette decides the starting season! When the last season ends, the side with more forest points (sapling 1, young tree 2, big tree 3) wins. 3 AI levels, 2 to 4 years long.\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "Click", "action": "Select your panel, then a glowing cell to move" },
+        { "key": "Wheel / Right-click / Q, E", "action": "Rotate the panel" },
+        { "key": "Seed button -> empty triangle", "action": "Plant a seed (1 per turn)" },
+        { "key": "Hover", "action": "Tree details" },
+        { "key": "Enter / Space", "action": "End turn" }
+      ],
+      "touch": [
+        { "key": "Tap", "action": "Select a panel, then a glowing cell to move" },
+        { "key": "Rotate buttons", "action": "Rotate the panel" },
+        { "key": "Seed button -> empty triangle", "action": "Plant a seed" },
+        { "key": "Tap a triangle", "action": "Tree details (right panel)" },
+        { "key": "Landscape", "action": "Play with your phone sideways" }
+      ]
+    }
+  },
   "KumataEigo": {
     "title": "Kumata's English School",
     "tagline": "Reveal letters with the ball and match English to Japanese!",
