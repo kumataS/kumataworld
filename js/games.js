@@ -1321,6 +1321,7 @@ window.KUMATA_GAMES = [
       "音楽：魔王魂",
     emoji: "🌳", color: "#3f9a3a",
     apk: APK_RELEASE + "KumataShokuju.apk",
+    youtube: "https://youtube.com/shorts/QmAoJHHvVwQ",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
