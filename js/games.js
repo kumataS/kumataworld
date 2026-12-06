@@ -1320,6 +1320,7 @@ window.KUMATA_GAMES = [
       "はじまりの 季節は ルーレットで 決定! 最後に 森ポイント（若木1・成木2・大木3）が 多い方の 勝ち。AI の 強さは 3段階、長さは 2〜4年。\n" +
       "音楽：魔王魂",
     emoji: "🌳", color: "#3f9a3a",
+    apk: APK_RELEASE + "KumataShokuju.apk",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
