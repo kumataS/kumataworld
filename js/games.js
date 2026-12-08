@@ -1398,6 +1398,7 @@ window.KUMATA_GAMES = [
       "先攻は ルーレットで 決定。ギアを 全部 置くか 指定ギアが 全部 回ったら おしまい。CPU（3段階）と 全8ステージ、1台で 2人対戦も。\n" +
       "音楽：魔王魂",
     apk: APK_RELEASE + "GearRensa.apk",
+    youtube: "https://youtube.com/shorts/i1oJx0395KM",
     emoji: "⚙️", color: "#c0392b",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
