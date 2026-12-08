@@ -1396,6 +1396,7 @@ window.KUMATA_GAMES = [
       "紫の 指定ギアは 回る 向きが 決まっていて、逆向きに 回すと 相手の 点に。「移動」で 自分の ギアを 動かして 相手の 連鎖を 止める ことも できる!\n" +
       "先攻は ルーレットで 決定。ギアを 全部 置くか 指定ギアが 全部 回ったら おしまい。CPU（3段階）と 全8ステージ、1台で 2人対戦も。\n" +
       "音楽：魔王魂",
+    apk: APK_RELEASE + "GearRensa.apk",
     emoji: "⚙️", color: "#c0392b",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
