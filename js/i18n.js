@@ -19,7 +19,7 @@
   if (lang === "en") {
     const SUBJECT = { 算数: "Math", 国語: "Japanese", 英語: "English", 地理: "Geography", 化学: "Chemistry", 図工: "Arts & Crafts", 美術: "Art", 家庭科: "Home Ec" };
     const AGE = { "小学生〜": "Ages 6+", "小学校低学年〜": "Ages 6+", "小学校中学年〜": "Ages 8+", "小学校高学年〜": "Ages 10+", "中学生〜": "Ages 12+", "だれでも": "Everyone" };
-    const PLAYERS = { "1人": "1 player", "1人(AI) / 2〜3人オンライン": "1 player (vs AI) / 2-3 players online", "1人(CPU) / 2人オンライン": "1 player (vs CPU) / 2 players online" };
+    const PLAYERS = { "1人": "1 player", "1〜2人": "1-2 players", "1人(AI) / 2〜3人オンライン": "1 player (vs AI) / 2-3 players online", "1人(CPU) / 2人オンライン": "1 player (vs CPU) / 2 players online" };
     const en = window.KUMATA_GAMES_EN || {};
     (window.KUMATA_GAMES || []).forEach(g => {
       const t = en[g.id];

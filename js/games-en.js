@@ -1438,5 +1438,56 @@ window.KUMATA_GAMES_EN = {
         }
       ]
     }
+  },
+  "JuushinBattle": {
+    "title": "Center of Gravity Battle",
+    "tagline": "Tilt the board with weights and drop your rival's marbles into the holes!",
+    "description": "Kumata and Pochi the dog battle by tilting a maze board with weights! The board balances on a pivot in the middle, and its grooves hold 5 blue and 5 red marbles.\nThe board is split into 10 maze territories, and each marble rolls around in its own maze.\nOn your turn you do just one thing: place a heavy weight, move one, or take one back. Watch the center-of-gravity marker and the X/Y tilt preview to plan your move.\nPress \"Decide\" and the board tilts toward the center of gravity (up to 30°, 40° on advanced stages) and the marbles roll! There are slippery and rough grooves too.\nEvery 5 turns, ALL the holes move to new places! A roulette decides who goes first. Drop all of your rival's marbles to win. 12 stages vs the CPU (Pochi), or 2-player mode.\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        {
+          "key": "Weight button -> click",
+          "action": "Place a weight"
+        },
+        {
+          "key": "Drag",
+          "action": "Move your placed weight"
+        },
+        {
+          "key": "Release over the weight panel",
+          "action": "Take the weight back"
+        },
+        {
+          "key": "\"Decide\"",
+          "action": "Tilt the board and roll the marbles"
+        },
+        {
+          "key": "Right-drag / Wheel",
+          "action": "Rotate the view / Zoom"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Weight button -> tap",
+          "action": "Place a weight"
+        },
+        {
+          "key": "Drag",
+          "action": "Move your placed weight"
+        },
+        {
+          "key": "Release over the weight panel",
+          "action": "Take the weight back"
+        },
+        {
+          "key": "\"Decide\"",
+          "action": "Tilt the board and roll the marbles"
+        },
+        {
+          "key": "Drag / Two fingers",
+          "action": "Rotate the view / Zoom"
+        }
+      ]
+    }
   }
 };
