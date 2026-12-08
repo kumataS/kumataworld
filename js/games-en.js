@@ -1489,5 +1489,26 @@ window.KUMATA_GAMES_EN = {
         }
       ]
     }
+  },
+  "GearRensa": {
+    "title": "Gear Chain Factory",
+    "tagline": "Connect gears and turn the target gears! A versus puzzle decided by chain majority",
+    "description": "Kumata (red) and the Dog Factory Chief (blue) face off in a gear factory! Connect gears to the black motor gear and every gear in the chain starts turning.\nYou can place a gear anywhere on the board. Near other gears it snaps into a meshing spot (24 directions, every 15°), and there are bridge spots that mesh two gears at once.\nWhen a green or purple target gear starts turning, it's decided by chain majority: whoever owns more gears on the shortest chain from the motor to the target gets the points (a tie goes to the player who connected it).\nPurple targets must turn in the arrow's direction, or the points go to your rival! Use Move to relocate one of your gears and break your rival's chain.\nA roulette decides who goes first. The game ends when all gears are placed or every target is turning. 3 CPU levels, 8 stages, and 2-player mode on one device.\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "Add -> Click", "action": "Pick a spot (a preview appears)" },
+        { "key": "OK / Enter / Space", "action": "Confirm (or click the same spot again)" },
+        { "key": "Move -> your gear -> destination", "action": "Relocate a gear" },
+        { "key": "Right-click / Cancel", "action": "Cancel" },
+        { "key": "A / M / Esc", "action": "Add / Move / Stage select" }
+      ],
+      "touch": [
+        { "key": "Add -> Tap", "action": "Pick a spot" },
+        { "key": "OK", "action": "Confirm" },
+        { "key": "Move -> your gear -> destination", "action": "Relocate a gear" },
+        { "key": "Cancel / Pass", "action": "Cancel / Skip your turn" },
+        { "key": "Landscape", "action": "Play with your phone sideways" }
+      ]
+    }
   }
 };
