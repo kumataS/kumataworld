@@ -1510,5 +1510,26 @@ window.KUMATA_GAMES_EN = {
         { "key": "Landscape", "action": "Play with your phone sideways" }
       ]
     }
+  },
+  "KaitenMeiro": {
+    "title": "Kumata's Rotating Maze",
+    "tagline": "Rotate and swap hexagon tiles to reach the goal before the animals!",
+    "description": "Move the tiles of a hexagon maze and guide Kumata to the goal! Each tile has grooves, and Kumata walks automatically as long as the grooves connect.\nPass your number tiles in order (1 -> 2 -> 3), then head for the flag. Stepping on a later number first means you're out!\nEach turn you may rotate one tile, swap it with a neighbor, or wait. Then Kumata moves, and each rival touches one tile before moving.\nRivals don't just fix their own paths, they cut yours! You can't touch a tile a rival touched (x) on your next turn, and rivals can't touch the tiles you touched (guard).\nThe turtle, rabbit, fox and wolf each move a different number of steps. Warps and rocks appear too. 25 stages, ending with a huge 13x11 maze! Arrows always show everyone's next move.\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "Click", "action": "Select a tile" },
+        { "key": "Click again", "action": "Rotate the tile (or arrow buttons, wheel, right-click) -> Confirm" },
+        { "key": "Light-blue neighbor tile", "action": "Swap (the turn proceeds at once)" },
+        { "key": "Space / Enter", "action": "Confirm / Wait" },
+        { "key": "Z / R / Esc", "action": "Undo / Restart / Stage select" }
+      ],
+      "touch": [
+        { "key": "Tap", "action": "Select a tile" },
+        { "key": "Tap again", "action": "Rotate the tile (or arrow buttons) -> Confirm" },
+        { "key": "Light-blue neighbor tile", "action": "Swap" },
+        { "key": "Wait / Undo / Hint", "action": "Do nothing / Back one turn / Next move" },
+        { "key": "Landscape", "action": "Please hold your phone sideways" }
+      ]
+    }
   }
 };
