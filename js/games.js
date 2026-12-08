@@ -1435,6 +1435,7 @@ window.KUMATA_GAMES = [
       "カメ・ウサギ・キツネ・オオカミ で 進める 歩数が ちがう。ワープや 岩も 登場。全25ステージ、最後は 13×11 の 大迷路! 矢印で みんなの 次の 動きが 見えるよ。\n" +
       "音楽：魔王魂",
     emoji: "🌀", color: "#e8731a",
+    apk: APK_RELEASE + "KaitenMeiro.apk",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
