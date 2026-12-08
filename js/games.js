@@ -1359,6 +1359,7 @@ window.KUMATA_GAMES = [
       "5ターンごとに 穴の 位置が ぜんぶ シャッフル! 先攻は ルーレットで 決定。相手の 玉を ぜんぶ 落とせば かち。CPU（ポチ）と 12ステージ、ふたり対戦も。\n" +
       "音楽：魔王魂",
     emoji: "⚖️", color: "#e07a1a",
+    apk: APK_RELEASE + "JuushinBattle.apk",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
