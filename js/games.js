@@ -1438,6 +1438,7 @@ window.KUMATA_GAMES = [
       "音楽：魔王魂",
     emoji: "🌀", color: "#e8731a",
     apk: APK_RELEASE + "KaitenMeiro.apk",
+    youtube: "https://youtube.com/shorts/ZbyeNl8fiNw",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
