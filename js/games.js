@@ -1360,6 +1360,7 @@ window.KUMATA_GAMES = [
       "音楽：魔王魂",
     emoji: "⚖️", color: "#e07a1a",
     apk: APK_RELEASE + "JuushinBattle.apk",
+    youtube: "https://youtube.com/shorts/COsD4ReyByo",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
