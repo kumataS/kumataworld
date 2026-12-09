@@ -1026,7 +1026,7 @@ window.KUMATA_GAMES_EN = {
   "KumataCook": {
     "title": "Kumata's Restaurant",
     "tagline": "Pick ingredients and cooking methods to make the dish that was ordered!",
-    "description": "Little Kumata becomes a cook! Make dishes to match the orders from the shop's cat manager.\nOpen the big fridge and pick ingredients. Then on the counter, cut, mix, grill, boil, deep-fry... Think about the 11 cooking methods and the times, then press \"Done!\"\nYou're scored on ingredients, steps, order, and time. 70 points or more is a pass. 30 dishes in all, in Beginner, Intermediate, and Advanced. If you can't make it, you can see the model answer.",
+    "description": "Little Kumata becomes a cook! Make dishes to match the orders from the shop's cat manager.\nOpen the big fridge and pick ingredients. Then on the counter, cut, mix, grill, boil, deep-fry... Think about the 11 cooking methods and the times, then press \"Done!\"\nYou're scored on ingredients, steps, order, and time. 70 points or more is a pass. 50 dishes in all, from fried eggs to katsudon, in Beginner, Intermediate, and Advanced. If you can't make it, you can see the model answer.",
     "controls": {
       "pc": [
         {
