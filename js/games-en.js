@@ -1588,5 +1588,24 @@ window.KUMATA_GAMES_EN = {
         { "key": "Landscape", "action": "Please hold your phone sideways" }
       ]
     }
+  },
+  "KumataHanabi": {
+    "title": "Kumata's Fireworks Workshop",
+    "tagline": "Pack stars into a shell, launch your own fireworks and produce a fireworks festival!",
+    "description": "Make fireworks with Kumata, the fireworks craftsman!\nPack gunpowder stars into a half shell. Trace over the slots to place the same star in a row, and little Kumata throws them in.\n7 kinds (Peony, Chrysanthemum, Kamuro, Willow, Palm, Senrin, Strobe) x 10 colors, plus heart, smiley and Saturn shapes in the middle.\nTest-fire it: whoosh... BOOM! Your shell is scored on its burst height, roundness, spread and fade-out. The Fireworks Guide explains real fireworks too.\nLine up your works to produce a 0-10 second fireworks festival, and watch from the ground, the sky, or a drone flying close to the fireworks!\nBGM: contedefees HiLi",
+    "controls": {
+      "pc": [
+        { "key": "Choose kind / color", "action": "Click in the left panel" },
+        { "key": "Trace / click the shell", "action": "Pack stars (shape stamps and symmetry on the right)" },
+        { "key": "Test fire!", "action": "Launch and get a score" },
+        { "key": "Drag / Wheel", "action": "Look around / zoom" },
+        { "key": "WASD, E/Q", "action": "Fly the drone, up / down" }
+      ],
+      "touch": [
+        { "key": "Tap / trace", "action": "Pack stars / press buttons" },
+        { "key": "Stick", "action": "Move the drone" },
+        { "key": "Landscape", "action": "Please hold your phone sideways" }
+      ]
+    }
   }
 };
