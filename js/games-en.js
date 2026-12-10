@@ -1531,5 +1531,62 @@ window.KUMATA_GAMES_EN = {
         { "key": "Landscape", "action": "Please hold your phone sideways" }
       ]
     }
+  },
+  "KumataTypingJapan": {
+    "title": "Kumata's Typing Trip: Japan",
+    "tagline": "Type station names and sights in romaji and travel all over Japan by train!",
+    "description": "A typing game where you travel around Japan with Kumata by train, bus and ferry!\nThe roulette shows two destinations: type the one you want to visit and set off. Shinkansen, local trains, buses and ferries run along the route map.\nType the next station's name before you pass it to go straight through. Too late, and you get off and explore that town!\nWhen you arrive, explore the prefecture and type local sights and specialties to discover them. They are saved in your Local Guide.\n47 prefectures, 234 stations and ports, over 500 sights. Try the Around-Japan course too (north along the Pacific, back south along the Sea of Japan).\nOn phones, play with the on-screen keyboard. (Words are typed in Japanese romaji.)\nMusic: Maou-Damashii / Map: Global Map Japan (GSI) / Rail: National Land Numerical Information (MLIT), processed",
+    "controls": {
+      "pc": [
+        { "key": "Romaji typing", "action": "Type place, station and sight names (turn Japanese IME off)" },
+        { "key": "Up/Down / Left/Right", "action": "Choose on the title / change course, time and speed" },
+        { "key": "Enter", "action": "Confirm / next trip" },
+        { "key": "Backspace", "action": "Retype" },
+        { "key": "Esc", "action": "Pause (the clock stops)" }
+      ],
+      "touch": [
+        { "key": "On-screen keyboard", "action": "Tap the keys at the bottom (the next key lights up orange)" },
+        { "key": "Tap", "action": "Choose buttons" },
+        { "key": "Landscape", "action": "Please hold your phone sideways" }
+      ]
+    }
+  },
+  "KumataTypingWorld": {
+    "title": "Kumata's Typing Trip: World",
+    "tagline": "Fly, ride and sail over a spinning globe! Type place names to go around the world",
+    "description": "A typing game where you travel the world with Kumata, starting from Tokyo!\nThe roulette shows two destinations: type the city you want to visit. Travel by plane, train, bus and ship over a spinning Earth.\nType the countries, seas, mountains and sights you can see from the sky or sea (even a sea of clouds or whales!) before you pass them. Europe by rail, the islands of the Philippines and Greece by ship.\nWhen you arrive, explore the country and type its sights and specialties to discover them.\n43 countries and regions, 132 cities, over 300 sights. Try going around the world eastward or westward!\nOn phones, play with the on-screen keyboard. (Words are typed in Japanese romaji.)\nMusic: Maou-Damashii / Map: Natural Earth / Earth: NASA Earth Observatory (Blue Marble)",
+    "controls": {
+      "pc": [
+        { "key": "Romaji typing", "action": "Type city, country and sight names (turn Japanese IME off)" },
+        { "key": "Up/Down / Left/Right", "action": "Choose on the title / change course, time and speed" },
+        { "key": "Enter", "action": "Confirm / next trip" },
+        { "key": "Backspace", "action": "Retype" },
+        { "key": "Esc", "action": "Pause (the clock stops)" }
+      ],
+      "touch": [
+        { "key": "On-screen keyboard", "action": "Tap the keys at the bottom (the next key lights up orange)" },
+        { "key": "Tap", "action": "Choose buttons" },
+        { "key": "Landscape", "action": "Please hold your phone sideways" }
+      ]
+    }
+  },
+  "KumataHanabi": {
+    "title": "Kumata's Fireworks Workshop",
+    "tagline": "Pack stars into a shell, launch your own fireworks and produce a fireworks festival!",
+    "description": "Make fireworks with Kumata, the fireworks craftsman!\nPack gunpowder stars into a half shell. Trace over the slots to place the same star in a row, and little Kumata throws them in.\n7 kinds (Peony, Chrysanthemum, Kamuro, Willow, Palm, Senrin, Strobe) x 10 colors, plus heart, smiley and Saturn shapes in the middle.\nTest-fire it: whoosh... BOOM! Your shell is scored on its burst height, roundness, spread and fade-out. The Fireworks Guide explains real fireworks too.\nLine up your works to produce a 0-10 second fireworks festival, and watch from the ground, the sky, or a drone flying close to the fireworks!\nBGM: contedefees HiLi",
+    "controls": {
+      "pc": [
+        { "key": "Choose kind / color", "action": "Click in the left panel" },
+        { "key": "Trace / click the shell", "action": "Pack stars (shape stamps and symmetry on the right)" },
+        { "key": "Test fire!", "action": "Launch and get a score" },
+        { "key": "Drag / Wheel", "action": "Look around / zoom" },
+        { "key": "WASD, E/Q", "action": "Fly the drone, up / down" }
+      ],
+      "touch": [
+        { "key": "Tap / trace", "action": "Pack stars / press buttons" },
+        { "key": "Stick", "action": "Move the drone" },
+        { "key": "Landscape", "action": "Please hold your phone sideways" }
+      ]
+    }
   }
 };
