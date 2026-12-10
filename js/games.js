@@ -1477,6 +1477,7 @@ window.KUMATA_GAMES = [
       "スマホでは 画面キーボードで 遊べるよ。\n" +
       "音楽：魔王魂 ／ 地図：地球地図日本(国土地理院) ／ 路線：国土数値情報(鉄道データ)(国土交通省)を加工",
     emoji: "🚄", color: "#e0483c",
+    apk: APK_RELEASE + "KumataTypingJapan.apk",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg"],
     controls: {
       pc: [
@@ -1513,6 +1514,7 @@ window.KUMATA_GAMES = [
       "スマホでは 画面キーボードで 遊べるよ。\n" +
       "音楽：魔王魂 ／ 地図：Natural Earth ／ 地球：NASA Earth Observatory (Blue Marble)",
     emoji: "🌏", color: "#2f7fd6",
+    apk: APK_RELEASE + "KumataTypingWorld.apk",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg"],
     controls: {
       pc: [
