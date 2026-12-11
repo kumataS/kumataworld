@@ -1553,6 +1553,7 @@ window.KUMATA_GAMES = [
       "BGM：こんとどうふぇ HiLi",
     emoji: "🎆", color: "#d9572b",
     apk: APK_RELEASE + "KumataHanabi.apk",
+    youtube: "https://youtube.com/shorts/zFE36zWuRMQ",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg"],
     controls: {
       pc: [
