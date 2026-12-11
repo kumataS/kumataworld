@@ -1550,6 +1550,7 @@ window.KUMATA_GAMES = [
       "作った 作品を ならべて 0〜10秒の 花火大会を プロデュース。地上・上空・ドローンに 乗って、好きな 場所から 見よう!\n" +
       "BGM：こんとどうふぇ HiLi",
     emoji: "🎆", color: "#d9572b",
+    apk: APK_RELEASE + "KumataHanabi.apk",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg"],
     controls: {
       pc: [
