@@ -31,6 +31,7 @@ window.KUMATA_GAMES = [
   // ======================== まなぶ ゲーム ========================
   {
     id: "いちどういっとにふよんじゅうさんけん",
+    webgl: "https://kumatas.github.io/kumataworld-games/%E3%81%84%E3%81%A1%E3%81%A9%E3%81%86%E3%81%84%E3%81%A3%E3%81%A8%E3%81%AB%E3%81%B5%E3%82%88%E3%82%93%E3%81%98%E3%82%85%E3%81%86%E3%81%95%E3%82%93%E3%81%91%E3%82%93/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "いちどういっと にふよんじゅうさんけん",
     icon: "いちどういっとにふよんじゅうさんけん_icon.jpg",
     seo: {
@@ -64,6 +65,7 @@ window.KUMATA_GAMES = [
   },
   {
     id: "AroundtheWorld!",
+    webgl: "https://kumatas.github.io/kumataworld-games/AroundtheWorld%21/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "Around the World!",
     icon: "AroundtheWorld_icon.jpg",
     seo: {
@@ -327,6 +329,7 @@ window.KUMATA_GAMES = [
 
   {
     id: "ElementWars",
+    webgl: "https://kumatas.github.io/kumataworld-games/ElementWars/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "Oくん 元素の海をいく!(体験版)",
     icon: "ElementWars_icon.jpg",
     seo: {
@@ -425,6 +428,7 @@ window.KUMATA_GAMES = [
   },
   {
     id: "SkiBigAir",
+    webgl: "https://kumatas.github.io/kumataworld-games/SkiBigAir/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "SKI BIG AIR",
     icon: "SkiBigAir_Icon.jpg",
     seo: {
@@ -464,6 +468,7 @@ window.KUMATA_GAMES = [
   },
   {
     id: "BallHockey",
+    webgl: "https://kumatas.github.io/kumataworld-games/BallHockey/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "BallHockey",
     icon: "BallHockey_icon.jpg",
     seo: {
@@ -495,6 +500,7 @@ window.KUMATA_GAMES = [
   },
   {
     id: "はさみん",
+    webgl: "https://kumatas.github.io/kumataworld-games/%E3%81%AF%E3%81%95%E3%81%BF%E3%82%93/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "はさみん",
     icon: "hasaminIcon.png",
     seo: {
@@ -1053,6 +1059,7 @@ window.KUMATA_GAMES = [
   },
   {
     id: "Sensuikan3D",
+    webgl: "https://kumatas.github.io/kumataworld-games/Sensuikan3D/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "潜水艦 vs 大艦隊 3D",
     icon: "Sensuikan3D_icon.png",
     seo: {
@@ -1460,6 +1467,7 @@ window.KUMATA_GAMES = [
   },
   {
     id: "KumataTypingJapan",
+    webgl: "https://kumatas.github.io/kumataworld-games/KumataTypingJapan/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "クマタのタイピング旅行 日本旅行編",
     icon: "KumataTypingJapan_icon.png",
     seo: {
@@ -1498,6 +1506,7 @@ window.KUMATA_GAMES = [
   },
   {
     id: "KumataTypingWorld",
+    webgl: "https://kumatas.github.io/kumataworld-games/KumataTypingWorld/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "クマタのタイピング旅行 世界旅行編",
     icon: "KumataTypingWorld_icon.png",
     seo: {
