@@ -1606,5 +1606,22 @@ window.KUMATA_GAMES_EN = {
         { "key": "Portrait or landscape", "action": "Both work" }
       ]
     }
+  },
+  "KumataDaifugo": {
+    "title": "Kumata's Daifugo",
+    "tagline": "The card ranks keep changing! A 4-player Daifugo (President) game",
+    "description": "Play Daifugo (also known as President) with Kumata, Rabbit, Wolf and Tonton! But in this game, the strength of the cards changes again and again during play.\nA roulette picks the strongest number and the order (ascending or descending). Example: strongest 7, ascending → 8 < 9 < … < A < 3 < … < 7.\nWhen the table is cleared 4 times, the ranks change! Playing a Joker changes them at that very moment, and the cards on the table are compared again with the new ranks.\nThe strength ladder on the right always shows the current order and the cards in your hand.\nRabbit is honest and shows it on her face. Wolf has a poker face and plays smart. Tonton is chatty and leaks hints.\nChoose 1 to 3 opponents and play 1, 3 or 5 rounds; the highest total score wins.\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "Click", "action": "Choose cards (when following, the right number is picked for you)" },
+        { "key": "Play", "action": "Play the chosen cards" },
+        { "key": "Pass", "action": "Don't play (you can't play again until the table is cleared)" },
+        { "key": "Number above a card", "action": "Current strength (12 = strongest, ★ = Joker)" }
+      ],
+      "touch": [
+        { "key": "Tap", "action": "Choose cards → Play / Pass" },
+        { "key": "Landscape", "action": "Please play with your phone sideways" }
+      ]
+    }
   }
 };
