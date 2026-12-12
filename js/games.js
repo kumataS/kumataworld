@@ -1637,6 +1637,7 @@ window.KUMATA_GAMES = [
       "BGM：こんとどうふぇ HiLi",
     emoji: "👑", color: "#d9932b",
     apk: APK_RELEASE + "KumataDaifugo.apk",
+    youtube: "https://youtube.com/shorts/FU07mcz2lBU",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
