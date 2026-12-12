@@ -1635,6 +1635,7 @@ window.KUMATA_GAMES = [
       "あいては 1〜3人から えらべて、1・3・5かいせんの 合計点で ゆうしょうを きめるよ。\n" +
       "BGM：こんとどうふぇ HiLi",
     emoji: "👑", color: "#d9932b",
+    apk: APK_RELEASE + "KumataDaifugo.apk",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
