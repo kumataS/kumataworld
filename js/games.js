@@ -1598,6 +1598,7 @@ window.KUMATA_GAMES = [
       "表情・会話・カードの 並べ方・交換枚数 から 手札を 推理。「メモ」で 過去の 表情や 発言を 見返して クセを 見ぬこう! クマタも 演技が できるよ。\n" +
       "音楽：魔王魂",
     emoji: "🃏", color: "#c8553d",
+    apk: APK_RELEASE + "KumataPoker.apk",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
