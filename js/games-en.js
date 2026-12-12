@@ -1588,5 +1588,23 @@ window.KUMATA_GAMES_EN = {
         { "key": "Landscape", "action": "Please hold your phone sideways" }
       ]
     }
+  },
+  "KumataPoker": {
+    "title": "Kumata's Poker Face",
+    "tagline": "Read hands from faces, chatter and card order: 4-player poker!",
+    "description": "5-card draw poker with Kumata, Rabbit, Wolf and Tonton (Pig): 5 games, and whoever has the most chips at the end wins!\nDeal 5 cards → use your ability → swap cards once → choose your attitude → bet → showdown.\nThere are 4 peek abilities (Red Eye, Black Eye, Even Eye, Odd Eye) that move clockwise to the next player every game.\nRabbit is honest and shows it on her face. Wolf has a poker face (but maybe a habit?). Tonton is chatty and leaks hints (some are lies).\nGuess their hands from faces, words, how they arrange cards and how many they swap. Check the Memo to find their habits! Kumata can act too.\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "Click", "action": "Choose buttons and cards" },
+        { "key": "Ability", "action": "Use → choose who to peek at" },
+        { "key": "Swap", "action": "Click cards you don't need → Swap" },
+        { "key": "Bet", "action": "Check / Bet, Call / Raise, Fold" },
+        { "key": "Memo", "action": "Review everyone's faces, words and results" }
+      ],
+      "touch": [
+        { "key": "Tap", "action": "Choose buttons and cards" },
+        { "key": "Portrait or landscape", "action": "Both work" }
+      ]
+    }
   }
 };
