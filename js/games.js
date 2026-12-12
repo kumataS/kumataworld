@@ -1599,6 +1599,7 @@ window.KUMATA_GAMES = [
       "音楽：魔王魂",
     emoji: "🃏", color: "#c8553d",
     apk: APK_RELEASE + "KumataPoker.apk",
+    youtube: "https://youtube.com/shorts/CQw0Wb6yp5Q",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
