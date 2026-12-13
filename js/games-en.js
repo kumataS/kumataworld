@@ -1625,7 +1625,7 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "TorokkoRace": {
-    "title": "Kumata's Jungle Gym Trolley Race",
+    "title": "Kumata's Jungle Gym Trolley Coaster",
     "tagline": "Pick your path at every pipe junction and race to the goal on a jungle gym!",
     "description": "Kumata rides a trolley along a jungle-gym course made of pipes! The trolley moves by itself, so before each junction choose straight, right, left, up a level or down a level.\nGoing up is slow and going down is fast, so the shortest path is not always the quickest!\nRusty pipes crumble when you ride them. Striped rotating poles turn 90° with your trolley on them (yellow-black = down, light blue = up, green = right, purple = left). Pusher blocks knock you off if you pass beside them while they are red! There are warp spheres too. Fall off and you restart from the start.\nIn Race mode you compete with 3 CPUs (Lion, Wolf and Rabbit); the race ends when someone reaches the goal. In Time Attack, reach the goal before time runs out.\n30 stages: the higher the number, the bigger the course and the more traps!\nMusic: Maou-Damashii",
     "controls": {
