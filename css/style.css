@@ -558,3 +558,10 @@ html.yt-modal-lock, html.yt-modal-lock body { overflow: hidden; }
 @media (max-width: 420px) {
   .site-header .logo-text { display: none; }
 }
+
+/* YouTube チャンネル登録(新作の おしらせ) */
+.yt-sub { margin-top: 18px; }
+.yt-sub p { margin: 0 0 8px; font-weight: 800; }
+.btn.yt-sub-btn { background: #fff; color: #ff0033; border-color: #ff0033; box-shadow: 0 5px 0 #b80024; }
+.btn.yt-sub-btn:hover { box-shadow: 0 7px 0 #b80024; }
+.btn.yt-sub-btn:active { box-shadow: 0 1px 0 #b80024; }

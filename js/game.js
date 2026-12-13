@@ -133,6 +133,8 @@
 
   // YouTube ショート動画(どの たんまつでも 出す)
   if (game.youtube) html += `<a class="btn yt" href="${esc(game.youtube)}" target="_blank" rel="noopener" data-yt>🎬 ${L("どうがを 見る", "Watch the video")}</a>`;
+  // チャンネル登録(あたらしい ゲームの おしらせ)
+  html += `<a class="btn yt-sub-btn" href="https://www.youtube.com/@kumata-v1h?sub_confirmation=1" target="_blank" rel="noopener">🔔 ${L("チャンネル登録で 新作の おしらせ", "Subscribe for new game alerts")}</a>`;
 
   if (game.apk && !game.googlePlay && !DEVICE.ios) {
     html += `
