@@ -1672,6 +1672,7 @@ window.KUMATA_GAMES = [
       "ステージは 全30面。数字が 大きいほど コースが 大きく、罠が 多くなる!\n" +
       "音楽：魔王魂",
     emoji: "🎢", color: "#e8892b",
+    apk: APK_RELEASE + "TorokkoRace.apk",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
