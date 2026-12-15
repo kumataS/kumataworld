@@ -1691,4 +1691,41 @@ window.KUMATA_GAMES = [
     },
     age: "小学生〜", players: "1人", updated: "2026/12/13",
   },
+  {
+    id: "CatsWayHome3",
+    title: "Cat's Way Home 3",
+    icon: "CatsWayHome3_icon.png",
+    webgl: "https://kumatas.github.io/kumataworld-games/CatsWayHome3/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
+    seo: {
+      title: "「Cat's Way Home 3」 暗い迷路をライトで照らして白ネコを家へ 無料の迷路パズルゲーム",
+      description: "白ネコが暗い迷路をぬけておうちへ帰る、ターン制の迷路パズルゲーム。スライムと電池はライトの中だけ見える。矢印で次の動きを読み、残りの電池を考えながら、追いかけてくるスライムをよけて進もう。全30ステージ。PC・スマホのブラウザで無料で遊べます。",
+    },
+    category: "play",
+    tagline: "暗い 迷路を ライトで 照らして、白ネコを おうちへ!",
+    description:
+      "白ネコが 迷路を ぬけて おうちへ 帰る、1手ずつ 考える パズルゲーム。ネコが 1マス 動くと、スライムたちも 動く。ふれたら アウト!\n" +
+      "スライムと 電池は ライトの 中だけ 見えるよ。小・中・大の 3段階で、広く 照らすほど 電池が たくさん へる。電池を ひろうと +12!\n" +
+      "スライムの 矢印は「次に 進む 向き」。必ず その 通りに 動くので、「待つ」で やりすごすのも 作戦。\n" +
+      "スライムは 5しゅるい。青=ネコが 動いた ときだけ 動く、黄=まっすぐ 進んで 引き返す、緑=見回り、紫=気まぐれ、赤=追いかけてくる。しげみに かくれると 安全だよ。\n" +
+      "全30ステージ。お庭の 迷路から 地下いせきまで、★3つを めざそう!\n" +
+      "音楽：魔王魂",
+    emoji: "🔦", color: "#3b5fa8",
+    screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
+    controls: {
+      pc: [
+        { key: "矢印 / WASD", action: "ネコが 1マス 動く" },
+        { key: "スペース", action: "待つ" },
+        { key: "1 / 2 / 3", action: "ライト 小・中・大（0 で けす）" },
+        { key: "クリック", action: "ボタン・となりの マスでも 動ける" },
+        { key: "Esc", action: "ひとやすみ" },
+      ],
+      touch: [
+        { key: "▲▼◀▶", action: "ネコが 1マス 動く" },
+        { key: "待つ", action: "その場で 待つ" },
+        { key: "大・中・小", action: "ライトの 広さを かえる" },
+        { key: "横向き", action: "スマホは 横向きで あそんでね" },
+      ],
+    },
+    age: "小学生〜", players: "1人", updated: "2026/12/15",
+  },
 ];

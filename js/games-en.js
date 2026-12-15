@@ -1666,5 +1666,25 @@ window.KUMATA_GAMES_EN = {
         }
       ]
     }
+  },
+  "CatsWayHome3": {
+    "title": "Cat's Way Home 3",
+    "tagline": "Light up the dark maze and bring the white cat home!",
+    "description": "A turn-based puzzle: guide the white cat through the maze and back home. Every time the cat moves 1 square, the slimes move too. Touch one and you're caught!\nYou can only see slimes and batteries inside your light. Choose small, medium or large: the wider the light, the more battery it uses each turn. Each battery you pick up gives +12!\nA slime's arrow shows where it will move next, and it is always true, so waiting for it to pass is a good trick.\nThere are 5 kinds of slime: blue moves only when the cat moves, yellow goes straight and bounces back, green patrols, purple is random, and red chases you. Bushes are safe places to hide.\n30 stages, from garden mazes to underground ruins. Go for 3 stars!\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "Arrows / WASD", "action": "Move the cat 1 square" },
+        { "key": "Space", "action": "Wait" },
+        { "key": "1 / 2 / 3", "action": "Small / medium / large light (0 = off)" },
+        { "key": "Click", "action": "Use the buttons, or click a square next to the cat" },
+        { "key": "Esc", "action": "Pause" }
+      ],
+      "touch": [
+        { "key": "▲▼◀▶", "action": "Move the cat 1 square" },
+        { "key": "待つ", "action": "Wait" },
+        { "key": "大・中・小", "action": "Large / medium / small light" },
+        { "key": "Landscape", "action": "Hold your phone sideways" }
+      ]
+    }
   }
 };
