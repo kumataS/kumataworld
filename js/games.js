@@ -1711,6 +1711,7 @@ window.KUMATA_GAMES = [
       "音楽：魔王魂",
     emoji: "🔦", color: "#3b5fa8",
     apk: APK_RELEASE + "CatsWayHome3.apk",
+    youtube: "https://youtube.com/shorts/3lV1LqR3WOc",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
