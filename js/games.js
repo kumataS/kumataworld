@@ -1749,6 +1749,7 @@ window.KUMATA_GAMES = [
       "全20ステージ。床の 色は 1ステージに 10通り。★3つを めざそう!\n" +
       "音楽：魔王魂",
     emoji: "🐞", color: "#a8622a",
+    apk: APK_RELEASE + "BugMaze.apk",
     youtube: "https://youtube.com/shorts/hS_43GKyrOY",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
