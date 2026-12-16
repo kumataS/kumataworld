@@ -1686,5 +1686,27 @@ window.KUMATA_GAMES_EN = {
         { "key": "Landscape", "action": "Hold your phone sideways" }
       ]
     }
+  },
+  "BugMaze": {
+    "title": "Bug Maze",
+    "tagline": "Pick one of 9 insects and race through a maze carved in wood!",
+    "description": "An action game where you become an insect and run through a big maze carved in wood. Dodge enemy bugs or strike them from behind, and reach the star!\nChoose from 9 insects: rhinoceros beetle, stag beetle, mantis, dragonfly, grasshopper, cicada, spider, firefly and hornet. Each has its own speed, health and special move.\nIn narrow paths you can only go forward. You can turn only in rooms and at corners. Fly to any room of the same color for a shortcut! (The spider can't fly, but every maze can be finished on foot.)\nEnemies are weak from behind. The ring color shows how they move: blue moves when you move, red chases you, yellow goes straight.\n20 stages, each with 10 floor color patterns. Go for 3 stars!\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "Arrows", "action": "Go forward / turn in rooms" },
+        { "key": "Space", "action": "Attack" },
+        { "key": "X", "action": "Special move" },
+        { "key": "F", "action": "Fly to a room of the same color" },
+        { "key": "M", "action": "Map (stops time)" },
+        { "key": "Esc", "action": "Pause" }
+      ],
+      "touch": [
+        { "key": "前へ", "action": "Hold to go forward" },
+        { "key": "左へ / 右へ / 反転", "action": "Turn left / right / around in rooms" },
+        { "key": "攻撃 / 特殊", "action": "Attack / special move" },
+        { "key": "飛ぶ", "action": "Fly (or tap a glowing room)" },
+        { "key": "Landscape", "action": "Hold your phone sideways" }
+      ]
+    }
   }
 };
