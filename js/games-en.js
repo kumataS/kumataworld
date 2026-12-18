@@ -1708,5 +1708,24 @@ window.KUMATA_GAMES_EN = {
         { "key": "Landscape", "action": "Hold your phone sideways" }
       ]
     }
+  },
+  "ColorPush": {
+    "title": "Color Push",
+    "tagline": "Sink the color panels and roll the white and black balls into their goals!",
+    "description": "Pick a color and every panel of that color sinks. The board tilts down, left, up, right in turn with each press, and the balls roll along the sunken panels.\nThe previous color rises only after the balls stop rolling. Press the sunken color again to raise it, or press \"Keep\" to tilt with the panels as they are.\nWhite balls go to white pockets and black balls to black ones. They make a pained face when they hit a wall and cheer when they reach a goal!\nIn the frameless mode, a ball that leaves the board where there is no goal falls off! You can keep playing while at least one ball is left.\nScore = balls in goals x 1000 - presses x 10 (time doesn't matter). 30 stages x 2 modes, with a ranking for every stage!\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "1-6", "action": "Pick a color (or click a panel)" },
+        { "key": "Space", "action": "Keep (tilt without changing)" },
+        { "key": "Z", "action": "Undo one move" },
+        { "key": "R", "action": "Restart" }
+      ],
+      "touch": [
+        { "key": "Color buttons", "action": "Sink that color" },
+        { "key": "Panels", "action": "Pick the color of the tapped panel" },
+        { "key": "そのまま", "action": "Keep (tilt without changing)" },
+        { "key": "Portrait / landscape", "action": "Either way works on phones" }
+      ]
+    }
   }
 };
