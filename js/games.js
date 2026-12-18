@@ -1790,6 +1790,7 @@ window.KUMATA_GAMES = [
       "得点 = ゴールした玉 × 1000 − 押した回数 × 10(時間は 関係なし)。全30ステージ × 2モード、ステージごとの ランキングで 競おう!\n" +
       "音楽：魔王魂",
     emoji: "🟥", color: "#2465d8",
+    youtube: "https://youtube.com/shorts/riBmpZjp6wU",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
