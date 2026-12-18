@@ -1727,5 +1727,22 @@ window.KUMATA_GAMES_EN = {
         { "key": "Portrait / landscape", "action": "Either way works on phones" }
       ]
     }
+    },
+  "KumataOrchestra": {
+    "title": "Kumata's Orchestra",
+    "tagline": "The more you play the piano, the more animals join, until the orchestra is complete!",
+    "description": "The stage holds one instrument for each part of the song. At first only Kumata is there, at the piano. Play the keys in time with the falling notes.\nWith every correct note, animals arrive one by one: the wolf on cello, the rabbit on violin, the gorilla on timpani... and the music grows richer.\nWhen every instrument has a player, the orchestra is complete! The lion conductor shows up too.\nSongs: Twinkle Twinkle Little Star / Für Elise / Canon / Can-can (Orpheus in the Underworld) / Ode to Joy. Difficulty: Easy 4 keys to Pianist 12 keys (with black keys).\nScore = accuracy (correct notes / notes that came). After clearing, listen to the finished orchestra with \"Play together\".\nImporting your own songs (MP3, WAV, OGG, MIDI) works in the Windows and Android versions.\nSound: GeneralUser GS (S. Christian Collins) / Synth: MeltySynth (Nobuaki Tanaka, MIT License)",
+    "controls": {
+      "pc": [
+        { "key": "S D F J K L", "action": "Play the keys (Normal; Easy D F J K / Hard A to ; / Pianist A to J + W E T Y U)" },
+        { "key": "Click", "action": "You can also click the keys" },
+        { "key": "Esc", "action": "Pause" }
+      ],
+      "touch": [
+        { "key": "Keys", "action": "Tap to play (chords OK)" },
+        { "key": "せってい", "action": "Adjust the timing if notes feel off" },
+        { "key": "Portrait / landscape", "action": "Either way works on phones" }
+      ]
+    }
   }
 };

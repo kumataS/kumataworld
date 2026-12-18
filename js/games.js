@@ -1808,4 +1808,39 @@ window.KUMATA_GAMES = [
     },
     age: "小学生〜", players: "1人", updated: "2026/12/18",
   },
+  {
+    id: "KumataOrchestra",
+    title: "クマタのオーケストラ",
+    icon: "KumataOrchestra_icon.png",
+    webgl: "https://kumatas.github.io/kumataworld-games/KumataOrchestra/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
+    seo: {
+      title: "「クマタのオーケストラ」 ピアノの鍵盤で弾くほど動物が集まる 無料の3D音ゲー",
+      description: "流れてくる音符にあわせてピアノの鍵盤を弾こう。正解がふえるたびに、オオカミのチェロ、ウサギのバイオリン、ゴリラのティンパニ…と動物が1匹ずつ楽器の前にやってきて、すべての楽器がそろうとオーケストラ完成。きらきら星・エリーゼのために・カノン・天国と地獄・歓喜の歌の5曲、4鍵〜12鍵の4段階。PC・スマホのブラウザで無料で遊べます。",
+    },
+    category: "play",
+    tagline: "ピアノを 弾くほど 動物が 集まって、オーケストラが 完成!",
+    description:
+      "舞台には、曲の パートの 数だけ 楽器が 置いてあるよ。はじめは クマタの ピアノだけ。流れてくる 音符に あわせて 鍵盤を 弾こう。\n" +
+      "正解が ふえるたびに、オオカミの チェロ、ウサギの バイオリン、ゴリラの ティンパニ…と 動物が 1匹ずつ やってきて、音が どんどん 重なっていく。\n" +
+      "すべての 楽器に 動物が そろったら オーケストラ 完成! 指揮者の ライオンも 登場するよ。\n" +
+      "曲は きらきら星 / エリーゼのために / カノン / 天国と地獄 / 歓喜の歌 の 5曲。むずかしさは やさしい 4鍵 〜 ピアニスト 12鍵(黒鍵も)。\n" +
+      "得点 = 正解率(正解した 音符 ÷ 来た 音符)。クリアしたら「みんなで 演奏」で 完成した オーケストラを きけるよ。\n" +
+      "自分の 曲(MP3・WAV・OGG・MIDI)の 取り込みは Windows版・Android版で できます。\n" +
+      "音源：GeneralUser GS(S. Christian Collins) / シンセ：MeltySynth(Nobuaki Tanaka, MIT License)",
+    emoji: "🎻", color: "#b0475f",
+    screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
+    controls: {
+      pc: [
+        { key: "S D F J K L", action: "鍵盤を 弾く(ふつう。やさしい D F J K / むずかしい A〜; / ピアニスト A〜J + W E T Y U)" },
+        { key: "クリック", action: "鍵盤を クリックしても 弾ける" },
+        { key: "Esc", action: "ひとやすみ" },
+      ],
+      touch: [
+        { key: "鍵盤", action: "タッチして 弾く(同時おしも OK)" },
+        { key: "せってい", action: "音が ずれるときは 判定タイミングを 合わせる" },
+        { key: "縦・横", action: "スマホは 縦でも 横でも OK" },
+      ],
+    },
+    age: "小学生〜", players: "1人", updated: "2026/12/18",
+  },
 ];
