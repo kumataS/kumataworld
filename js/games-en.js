@@ -1766,5 +1766,22 @@ window.KUMATA_GAMES_EN = {
         { "key": "Landscape", "action": "Hold your phone sideways" }
       ]
     }
+  },
+  "KumataShichinarabe": {
+    "title": "Kumata's Sevens",
+    "tagline": "4-player Sevens with a Joker, wrap-around and chain plays!",
+    "description": "Play Sevens (Fan Tan) with Kumata, Rabbit, Wolf and Tonton (Pig) for 3 rounds. Finish 1st to 4th for 3, 2, 1 or 0 points; the highest total wins!\nAll 52 cards plus a Joker are dealt. Each suit starts from its 7, and you play the next number next to a card on the table.\nPut the Joker on any open spot you like: whoever holds the real card for that spot must play it right away, and the player after them is skipped!\nAfter A comes K, and after K comes A (wrap-around). If you hold the next card in the same direction, you can keep playing (chain play).\nRabbit is honest, Wolf has a poker face and is good at blocking, and Tonton is chatty and leaks hints (some are lies).\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "Click", "action": "Play a glowing card (a card you can play now)" },
+        { "key": "Joker", "action": "Click the Joker → click a glowing spot to place it (Back to cancel)" },
+        { "key": "Chain play", "action": "Click the next card / Stop here" },
+        { "key": "Rules", "action": "How to play and extra rules" }
+      ],
+      "touch": [
+        { "key": "Tap", "action": "Choose cards, spots and buttons" },
+        { "key": "Portrait or landscape", "action": "Both work" }
+      ]
+    }
   }
 };
