@@ -1744,5 +1744,25 @@ window.KUMATA_GAMES_EN = {
         { "key": "Portrait / landscape", "action": "Either way works on phones" }
       ]
     }
+  },
+  "KumataTreasure": {
+    "title": "Kumata's Treasure Hunt",
+    "tagline": "Use the number clues to dodge bombs, find treasure, and reach the goal flag!",
+    "description": "Explore a treasure island with Kumata! Bombs, treasures and items are hidden under the ground, and at first you only see grass.\nWhen Kumata steps on a tile, it shows how many of each are hidden in the 8 tiles around it: black (top-left) = bombs, red (bottom-right) = treasures, blue (top-right) = items. Combine the numbers to deduce what is where!\nStepping on a bomb costs 1 life; at 0 the game is over. Treasures: gold coins 100 / ruby 300 / crown 500 points. Items: heart (+1 life), magnifying glass (finds a nearby bomb), charm (blocks one bomb).\nIf you head straight for the goal, bombs and trees get in the way! Find a safe detour (there is always at least one bomb-free path).\nYou clear the stage by reaching the goal, even without all the treasure. 1 star: goal / 2 stars: half the treasure / 3 stars: all of it. 4 difficulty levels x 5 stages, plus random islands that change every time.\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "Click", "action": "Step to a neighboring tile (diagonals OK). Click a tile you've walked on to walk there" },
+        { "key": "Arrow keys / WASD", "action": "Step up, down, left or right" },
+        { "key": "Q E Z C", "action": "Step diagonally (numpad 7 9 1 3 too)" },
+        { "key": "Right-click / M", "action": "Mark a suspicious tile as a bomb / mark mode" },
+        { "key": "R", "action": "Restart" },
+        { "key": "Esc", "action": "Back to stage select" }
+      ],
+      "touch": [
+        { "key": "Tap", "action": "Step to a neighboring tile. Tap a tile you've walked on to walk there" },
+        { "key": "Mark button", "action": "Press it, then tap a tile to mark a bomb" },
+        { "key": "Landscape", "action": "Hold your phone sideways" }
+      ]
+    }
   }
 };
