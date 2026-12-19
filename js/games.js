@@ -1865,6 +1865,7 @@ window.KUMATA_GAMES = [
       "音楽：魔王魂",
     emoji: "💰", color: "#d9921a",
     apk: APK_RELEASE + "KumataTreasure.apk",
+    youtube: "https://youtube.com/shorts/M37daXwJRIY",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
