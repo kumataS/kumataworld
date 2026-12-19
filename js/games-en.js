@@ -1755,12 +1755,14 @@ window.KUMATA_GAMES_EN = {
         { "key": "Arrow keys / WASD", "action": "Step up, down, left or right" },
         { "key": "Q E Z C", "action": "Step diagonally (numpad 7 9 1 3 too)" },
         { "key": "Right-click / M", "action": "Mark a suspicious tile as a bomb / mark mode" },
+        { "key": "V", "action": "Zoom in around Kumata" },
         { "key": "R", "action": "Restart" },
         { "key": "Esc", "action": "Back to stage select" }
       ],
       "touch": [
         { "key": "Tap", "action": "Step to a neighboring tile. Tap a tile you've walked on to walk there" },
         { "key": "Mark button", "action": "Press it, then tap a tile to mark a bomb" },
+        { "key": "Zoom button", "action": "Show the area around Kumata bigger (on by default in Hard and Extreme)" },
         { "key": "Landscape", "action": "Hold your phone sideways" }
       ]
     }
