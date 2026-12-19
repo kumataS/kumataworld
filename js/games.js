@@ -1864,6 +1864,7 @@ window.KUMATA_GAMES = [
       "宝を 全部 集めなくても ゴールで クリア。★1 ゴール / ★2 宝 半分 / ★3 宝 全部。初級〜激ムズの 4難易度 × 5ステージ + 毎回 ちがう ランダム島。\n" +
       "音楽：魔王魂",
     emoji: "💰", color: "#d9921a",
+    apk: APK_RELEASE + "KumataTreasure.apk",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
       pc: [
