@@ -1829,6 +1829,7 @@ window.KUMATA_GAMES = [
       "自分の 曲(MP3・WAV・OGG・MIDI)の 取り込みは Windows版・Android版で できます。\n" +
       "音源：GeneralUser GS(S. Christian Collins) / シンセ：MeltySynth(Nobuaki Tanaka, MIT License)",
     emoji: "🎻", color: "#b0475f",
+    apk: APK_RELEASE + "KumataOrchestra.apk",
     youtube: "https://youtube.com/shorts/tOdEPoLxDa4",
     screenshots: ["ss1.jpg", "ss2.jpg", "ss3.jpg", "ss4.jpg", "ss5.jpg", "ss6.jpg"],
     controls: {
