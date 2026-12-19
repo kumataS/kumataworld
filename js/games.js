@@ -1892,6 +1892,7 @@ window.KUMATA_GAMES = [
     icon: "KumataShichinarabe_icon.png",
     webgl: "https://kumatas.github.io/kumataworld-games/KumataShichinarabe/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     apk: APK_RELEASE + "KumataShichinarabe.apk",
+    youtube: "https://youtube.com/shorts/QIBBsuMn8mU",
     seo: {
       title: "ジョーカーと循環ルールの4人七並べ「クマタの七並べ」 無料トランプゲーム",
       description: "クマタとウサギ・オオカミ・トントン(ブタ)の4人で遊ぶ七並べ。ジョーカーを好きな場所に置くと、そのカードを持つ人が強制出し+次の人はスキップ。AとKがつながる循環ルール、つながるカードを続けて出せる連続出しも。3ラウンドの合計点で優勝を決めよう。PC・スマホのブラウザで無料で遊べます。",
