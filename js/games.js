@@ -1927,6 +1927,7 @@ window.KUMATA_GAMES = [
     title: "Zero³（ゼロキューブ）",
     icon: "ZeroCube_icon.png",
     webgl: "https://kumatas.github.io/kumataworld-games/ZeroCube/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
+    apk: APK_RELEASE + "ZeroCube.apk",
     seo: {
       title: "数字キューブを入れかえて全部の列を0にする立体パズル「Zero³（ゼロキューブ）」 無料",
       description: "ルービックキューブのように並んだ−9〜+9の数字キューブを入れかえて、たて・よこ・奥行きすべての列の合計を0にする立体パズル。0になった列の数でキューブの色が黄緑→青→紫に変わり、全部紫でクリア。ヒントで正解の位置のキューブが赤く光る。2×2×2練習・3×3×3・4×4×4の3サイズ、問題は毎回ランダム。PC・スマホのブラウザで無料で遊べます。",
