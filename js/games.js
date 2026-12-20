@@ -67,7 +67,7 @@ window.KUMATA_GAMES = [
     id: "AroundtheWorld!",
     webgl: "https://kumatas.github.io/kumataworld-games/AroundtheWorld%21/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "Around the World!",
-    icon: "AroundtheWorld_icon.jpg",
+    icon: "AroundtheWorld_icon_t.png",
     seo: {
       title: "国当てクイズ「Around the World!」 世界195か国の地理ゲーム",
       description: "国の形を見て国名を当てる無料の世界地理クイズ。人口・面積・首都・世界遺産のヒント、195か国ぜんぶに挑む「195ALL」モード、オンラインランキングつき。地理の勉強や中学受験の対策にも。",
@@ -99,7 +99,7 @@ window.KUMATA_GAMES = [
   {
     id: "PlusMinus",
     title: "PlusMinus",
-    icon: "PlusMinus_icon.jpg",
+    icon: "PlusMinus_icon_t.png",
     seo: {
       title: "計算パズル「PlusMinus」 10の倍数で消す算数ゲーム",
       description: "+と−と数字のブロックで式をつくり、答えが10の倍数になると消える無料の落ちもの計算パズル。足し算・引き算の練習や頭の体操に。小学生から大人まで、ブラウザとAndroidで遊べます。",
@@ -132,7 +132,7 @@ window.KUMATA_GAMES = [
   {
     id: "Wakuwaku",
     title: "わくわく",
-    icon: "wakuwaku_icon.jpg",
+    icon: "wakuwaku_icon_t.png",
     seo: {
       title: "図形パズル「わくわく」 形を枠につめこむ算数ゲーム",
       description: "まる・三角・星など同じ面積の図形を回転させて、枠にいくつ入るか挑戦する無料の図形パズル。全13ステージと自由モード、オンラインランキングつき。図形感覚・空間認識のトレーニングに。",
@@ -231,7 +231,7 @@ window.KUMATA_GAMES = [
   {
     id: "クマタのパン屋さん",
     title: "クマタのパン屋さん",
-    icon: "kumataPan_icon.jpg",
+    icon: "kumataPan_icon_t.png",
     seo: {
       title: "パン生地切り分けゲーム「クマタのパン屋さん」 目分量で同じ重さに分ける無料ゲーム",
       description: "山のようにふくらんだパン生地を、包丁で切って注文どおりの重さに分ける目分量パズル。同じ重さでN等分、100gを何個・200gを何個など全30問。ずれが少ないほど高得点、早く終えるとスピードボーナス。PC・スマホのブラウザで無料で遊べます。",
@@ -263,7 +263,7 @@ window.KUMATA_GAMES = [
   {
     id: "AngouMistery(英語版)",
     title: "Mystery of the Lost Island",
-    icon: "Mystery of the Lost Island_icon.jpg",
+    icon: "Mystery_of_the_Lost_Island_icon_t.png",
     seo: {
       title: "英語の暗号解読ゲーム「Mystery of the Lost Island」 無料の謎解きアドベンチャー",
       description: "アルファベットが入れかわった英語の暗号を解読しながら、島の謎を解く無料の謎解きアドベンチャー。解けたセリフには日本語訳も表示できるので、英語の勉強にも。全4話。PC・スマホのブラウザで遊べます。",
@@ -296,7 +296,7 @@ window.KUMATA_GAMES = [
   {
     id: "AngouMistery(日本語版)",
     title: "動物たちの秘密の屋敷",
-    icon: "動物たちの秘密の屋敷_icon.jpg",
+    icon: "動物たちの秘密の屋敷_icon_t.png",
     seo: {
       title: "暗号解読ミステリー「動物たちの秘密の屋敷」 ひらがな暗号の無料謎解きゲーム",
       description: "動物たちの言葉は、ひらがなが入れかわった暗号だった。話を聞き、部屋を調べ、五十音パネルで文字を入れかえて解読し、事件の真相を推理する無料の謎解きゲーム。全4話。PC・スマホのブラウザで遊べます。",
@@ -430,7 +430,7 @@ window.KUMATA_GAMES = [
     id: "SkiBigAir",
     webgl: "https://kumatas.github.io/kumataworld-games/SkiBigAir/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "SKI BIG AIR",
-    icon: "SkiBigAir_Icon.jpg",
+    icon: "SkiBigAir_Icon_t.png",
     seo: {
       title: "「SKI BIG AIR」 スキー・スノボのビッグエア 無料スポーツゲーム",
       description: "ビッグキッカーで大ジャンプし、スピン・宙返り・グラブなどの空中技をきめる無料のスキー・スノーボードゲーム。技の難しさと着地で採点されるFREEと、お題に挑むCHALLENGEの2モード。ブラウザですぐ遊べます。",
@@ -797,7 +797,7 @@ window.KUMATA_GAMES = [
   {
     id: "ClimbClimb",
     title: "ClimbClimb",
-    icon: "ClimbClimb_Icon.jpg",
+    icon: "ClimbClimb_Icon_t.png",
     seo: {
       title: "岩山クライミングゲーム「ClimbClimb」 手足を動かして頂上を目指す無料ゲーム",
       description: "赤・黄・緑・青の突起をえらび、左手・右手・左足・右足を1つずつ動かして岩山の頂上を目指すクライミングゲーム。色の点数は毎回かわる！消える突起や雪山、反り返った壁など全10ステージ。PC・スマホのブラウザで無料で遊べます。",
@@ -863,7 +863,7 @@ window.KUMATA_GAMES = [
   {
     id: "GearBall",
     title: "ころころギア工場",
-    icon: "GearBall_icon.png",
+    icon: "GearBall_icon_t.png",
     seo: {
       title: "歯車パズルゲーム「ころころギア工場」 ギアを組んでボールを箱に入れる無料ゲーム",
       description: "ふしぎなおもちゃ工場で、歯車を穴に置いてかみ合わせ、落ちてくる玉を正しい箱へ運ぶ物理パズル。動力の歯車から白い歯車へ回転を伝えよう。かみ合った歯車は反対向きに回る！全25ステージ。PC・スマホのブラウザで無料で遊べます。",
@@ -958,7 +958,7 @@ window.KUMATA_GAMES = [
   {
     id: "GearGear3D",
     title: "ころころ工場3D",
-    icon: "GearGear3D_icon.png",
+    icon: "GearGear3D_icon_t.png",
     seo: {
       title: "立体パズルゲーム「ころころ工場3D」 ブロックを組んで玉を箱に入れる無料ゲーム",
       description: "おもちゃ工場の立体パズル。立方体・三角柱・円柱・球・三角錐・直方体のブロックを3Dの枠の中に置いて、上から落ちてくる玉を同じ色の箱へ運ぼう。ビー玉・テニスボール・鉄の玉で転がり方がちがう！初級から超上級まで全60ステージ。PC・スマホのブラウザで無料で遊べます。",
@@ -1061,7 +1061,7 @@ window.KUMATA_GAMES = [
     id: "Sensuikan3D",
     webgl: "https://kumatas.github.io/kumataworld-games/Sensuikan3D/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "潜水艦 vs 大艦隊 3D",
-    icon: "Sensuikan3D_icon.png",
+    icon: "Sensuikan3D_icon_t.png",
     seo: {
       title: "3D作戦ゲーム「潜水艦 vs 大艦隊 3D」 見えない敵艦隊から浮島を守る無料ゲーム",
       description: "潜水艦の艦長になって、見えない敵艦隊に魚雷を撃ちこむ3D作戦ゲーム。敵のミサイルが来たら海の中で前進・旋回・浮上・潜航してよけろ！空母は艦載機、戦艦は巡洋艦をしたがえてせまってくる。上陸されたら要塞が陥落！11面からは高速の小型艦とクラスター爆弾も登場。全20面、リプレイつき。PC・スマホのブラウザで無料で遊べます。",
@@ -1390,7 +1390,7 @@ window.KUMATA_GAMES = [
   {
     id: "GearRensa",
     title: "ギア連鎖工場",
-    icon: "GearRensa_icon.png",
+    icon: "GearRensa_icon_t.png",
     seo: {
       title: "ギアをつなぐ対戦パズル「ギア連鎖工場」 連鎖の多数決で指定ギアを取り合う無料ゲーム",
       description: "黒い動力ギアからギアをつないで、緑や紫の指定ギアを回す対戦パズル。15°ずつ噛み合う位置にピタッと吸着、連鎖に自分のギアが多い人が点をもらえる「連鎖の多数決」、紫は矢印の向き、先攻ルーレット。CPU3段階と全8ステージ、2人対戦も。PC・スマホのブラウザで無料で遊べます。",
@@ -1774,7 +1774,7 @@ window.KUMATA_GAMES = [
   {
     id: "ColorPush",
     title: "カラープッシュ",
-    icon: "ColorPush_icon.png",
+    icon: "ColorPush_icon_t.png",
     webgl: "https://kumatas.github.io/kumataworld-games/ColorPush/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     seo: {
       title: "「カラープッシュ」 色パネルをへこませて白と黒の玉をゴールへころがす 無料の3Dパズルゲーム",
@@ -1889,7 +1889,7 @@ window.KUMATA_GAMES = [
   {
     id: "KumataShichinarabe",
     title: "クマタの七並べ",
-    icon: "KumataShichinarabe_icon.png",
+    icon: "KumataShichinarabe_icon_t.png",
     webgl: "https://kumatas.github.io/kumataworld-games/KumataShichinarabe/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     apk: APK_RELEASE + "KumataShichinarabe.apk",
     youtube: "https://youtube.com/shorts/QIBBsuMn8mU",
@@ -1925,7 +1925,7 @@ window.KUMATA_GAMES = [
   {
     id: "ZeroCube",
     title: "Zero³（ゼロキューブ）",
-    icon: "ZeroCube_icon.png",
+    icon: "ZeroCube_icon_t.png",
     webgl: "https://kumatas.github.io/kumataworld-games/ZeroCube/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     apk: APK_RELEASE + "ZeroCube.apk",
     youtube: "https://youtube.com/shorts/4elufEc99ek",
