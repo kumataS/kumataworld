@@ -1469,7 +1469,7 @@ window.KUMATA_GAMES = [
     id: "KumataTypingJapan",
     webgl: "https://kumatas.github.io/kumataworld-games/KumataTypingJapan/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "クマタのタイピング旅行 日本旅行編",
-    icon: "KumataTypingJapan_icon.png",
+    icon: "KumataTypingJapan_icon_t.png",
     seo: {
       title: "ローマ字タイピングゲーム「クマタのタイピング旅行 日本旅行編」 駅名・名所を打って日本1周する無料ゲーム",
       description: "駅名・名所・名物をローマ字で打って、電車・バス・フェリーで日本じゅうを旅するタイピングゲーム。47都道府県・234の駅と港・500か所以上の名所。路線図の上を走る電車、途中下車、ご当地散策、日本1周コースも。PC・スマホのブラウザで無料で遊べます。",
@@ -1508,7 +1508,7 @@ window.KUMATA_GAMES = [
     id: "KumataTypingWorld",
     webgl: "https://kumatas.github.io/kumataworld-games/KumataTypingWorld/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     title: "クマタのタイピング旅行 世界旅行編",
-    icon: "KumataTypingWorld_icon.png",
+    icon: "KumataTypingWorld_icon_t.png",
     seo: {
       title: "ローマ字タイピングゲーム「クマタのタイピング旅行 世界旅行編」 回る地球の上を旅して世界1周する無料ゲーム",
       description: "都市・国・名所の名前をローマ字で打って、飛行機・鉄道・船で世界を旅するタイピングゲーム。NASAの衛星画像の地球の上を移動。43の国と地域・132の都市・300か所以上の名所。東まわり・西まわりの世界1周コースも。PC・スマホのブラウザで無料で遊べます。",
@@ -1546,7 +1546,7 @@ window.KUMATA_GAMES = [
   {
     id: "KumataHanabi",
     title: "クマタの花火工房",
-    icon: "KumataHanabi_icon2.png",
+    icon: "KumataHanabi_icon_t.png",
     seo: {
       title: "花火作りゲーム「クマタの花火工房」 星を詰めて花火玉を作り花火大会をひらく無料ゲーム",
       description: "花火玉に火薬の星を詰めて、自分だけの打ち上げ花火を作るゲーム。牡丹・菊・冠・柳・椰子・千輪・点滅の7種類×10色、ハートなどの型物も。試し打ちで玉の座り・盆・肩・消え口を採点。作品をならべて花火大会をプロデュースし、ドローンに乗って花火の近くを飛びまわれる。PC・スマホのブラウザで無料で遊べます。",
@@ -1619,7 +1619,7 @@ window.KUMATA_GAMES = [
   {
     id: "KumataDaifugo",
     title: "クマタの大富豪",
-    icon: "KumataDaifugo_icon.png",
+    icon: "KumataDaifugo_icon_t.png",
     webgl: "https://kumatas.github.io/kumataworld-games/KumataDaifugo/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     seo: {
       title: "つよさが変わる大富豪「クマタの大富豪」 ウサギ・オオカミ・トントンと遊ぶ無料トランプゲーム",
@@ -1656,7 +1656,7 @@ window.KUMATA_GAMES = [
   {
     id: "TorokkoRace",
     title: "クマタのジャングルジムトロッココースター",
-    icon: "TorokkoRace_icon2.png",
+    icon: "TorokkoRace_icon_t.png",
     webgl: "https://kumatas.github.io/kumataworld-games/TorokkoRace/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     seo: {
       title: "パイプのコースを走るレースゲーム「クマタのジャングルジムトロッココースター」 道をえらんでゴールをめざす無料3Dゲーム",
