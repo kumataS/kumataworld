@@ -1783,5 +1783,25 @@ window.KUMATA_GAMES_EN = {
         { "key": "Portrait or landscape", "action": "Both work" }
       ]
     }
+  },
+  "ZeroCube": {
+    "title": "Zero³ (ZeroCube)",
+    "tagline": "Swap the number cubes until every row, column and depth line adds up to 0!",
+    "description": "A 3D number puzzle built like a Rubik's Cube. Each cube shows a number from −9 to +9.\nSwap cubes so that every line - left-right, up-down and front-back - adds up to exactly 0!\nA cube's color shows how many of its lines are already 0: gray 0 → green 1 → blue 2 → purple 3 (done). Turn every cube purple to clear!\nSelect a cube to see the sums of its 3 lines. Stuck? Press Hint and the cubes already in their correct spot glow red.\n2×2×2 practice / 3×3×3 normal (27 lines) / 4×4×4 hard (48 lines). Every puzzle is random and always solvable.\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "Click", "action": "Select a cube, then click another to swap" },
+        { "key": "Drag", "action": "Drop a cube onto another to swap" },
+        { "key": "Drag empty space / right-drag", "action": "Rotate the cube" },
+        { "key": "Wheel", "action": "Zoom" },
+        { "key": "Hint", "action": "Cubes in their correct spot glow red" }
+      ],
+      "touch": [
+        { "key": "Tap", "action": "Select a cube, then tap another to swap (dragging works too)" },
+        { "key": "Swipe empty space", "action": "Rotate the cube" },
+        { "key": "Pinch", "action": "Zoom" },
+        { "key": "Portrait or landscape", "action": "Both work" }
+      ]
+    }
   }
 };
