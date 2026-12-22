@@ -1592,7 +1592,7 @@ window.KUMATA_GAMES_EN = {
   "KumataPoker": {
     "title": "Kumata's Poker",
     "tagline": "Read hands from faces, chatter and card order: 4-player poker!",
-    "description": "5-card draw poker with Kumata, Rabbit, Wolf and Tonton (Pig): 5 games, and whoever has the most chips at the end wins!\nDeal 5 cards → use your ability → swap cards once → choose your attitude → bet → showdown.\nThere are 4 peek abilities (Red Eye, Black Eye, Even Eye, Odd Eye) that move clockwise to the next player every game.\nRabbit is honest and shows it on her face. Wolf has a poker face (but maybe a habit?). Tonton is chatty and leaks hints (some are lies).\nGuess their hands from faces, words, how they arrange cards and how many they swap. Check the Memo to find their habits! Kumata can act too.\nMusic: Maou-Damashii",
+    "description": "5-card draw poker with Kumata, Rabbit, Wolf and Tonton (Pig): 5 games, and whoever has the most chips at the end wins!\nDeal 5 cards → use your ability → swap cards once → choose your attitude → bet → showdown.\nThere are 4 peek abilities (Red Eye, Black Eye, Even Eye, Odd Eye) that move clockwise to the next player every game.\nRabbit is honest and shows it on her face. Wolf has a poker face (but maybe a habit?). Tonton is chatty and leaks hints (some are lies).\nGuess their hands from faces, words, how they arrange cards and how many they swap. Check the Memo to find their habits! Kumata can act too.\nChoose Normal Rules on the title screen to play plain draw poker without the peeking powers.\nMusic: Maou-Damashii",
     "controls": {
       "pc": [
         { "key": "Click", "action": "Choose buttons and cards" },
@@ -1610,7 +1610,7 @@ window.KUMATA_GAMES_EN = {
   "KumataDaifugo": {
     "title": "Kumata's Daifugo",
     "tagline": "The card ranks keep changing! A 4-player Daifugo (President) game",
-    "description": "Play Daifugo (also known as President) with Kumata, Rabbit, Wolf and Tonton! But in this game, the strength of the cards changes again and again during play.\nA roulette picks the strongest number and the order (ascending or descending). Example: strongest 7, ascending → 8 < 9 < … < A < 3 < … < 7.\nWhen the table is cleared 4 times, the ranks change! Playing a Joker changes them at that very moment, and the cards on the table are compared again with the new ranks.\nThe strength ladder on the right always shows the current order and the cards in your hand.\nRabbit is honest and shows it on her face. Wolf has a poker face and plays smart. Tonton is chatty and leaks hints.\nChoose 1 to 3 opponents and play 1, 3 or 5 rounds; the highest total score wins.\nBGM: contedefees HiLi",
+    "description": "Play Daifugo (also known as President) with Kumata, Rabbit, Wolf and Tonton! But in this game, the strength of the cards changes again and again during play.\nA roulette picks the strongest number and the order (ascending or descending). Example: strongest 7, ascending → 8 < 9 < … < A < 3 < … < 7.\nWhen the table is cleared 4 times, the ranks change! Playing a Joker changes them at that very moment, and the cards on the table are compared again with the new ranks.\nThe strength ladder on the right always shows the current order and the cards in your hand.\nRabbit is honest and shows it on her face. Wolf has a poker face and plays smart. Tonton is chatty and leaks hints.\nChoose 1 to 3 opponents and play 1, 3 or 5 rounds; the highest total score wins.\nChoose Normal Rules on the title screen to play plain Daifugo where the order never changes (3 < … < A < Joker).\nBGM: contedefees HiLi",
     "controls": {
       "pc": [
         { "key": "Click", "action": "Choose cards (when following, the right number is picked for you)" },
@@ -1770,7 +1770,7 @@ window.KUMATA_GAMES_EN = {
   "KumataShichinarabe": {
     "title": "Kumata's Sevens",
     "tagline": "4-player Sevens with a Joker, wrap-around and chain plays!",
-    "description": "Play Sevens (Fan Tan) with Kumata, Rabbit, Wolf and Tonton (Pig) for 3 rounds. Finish 1st to 4th for 3, 2, 1 or 0 points; the highest total wins!\nAll 52 cards plus a Joker are dealt. Each suit starts from its 7, and you play the next number next to a card on the table.\nPut the Joker on any open spot you like: whoever holds the real card for that spot must play it right away, and the player after them is skipped!\nAfter A comes K, and after K comes A (wrap-around). If you hold the next card in the same direction, you can keep playing (chain play).\nRabbit is honest, Wolf has a poker face and is good at blocking, and Tonton is chatty and leaks hints (some are lies).\nMusic: Maou-Damashii",
+    "description": "Play Sevens (Fan Tan) with Kumata, Rabbit, Wolf and Tonton (Pig) for 3 rounds. Finish 1st to 4th for 3, 2, 1 or 0 points; the highest total wins!\nAll 52 cards plus a Joker are dealt. Each suit starts from its 7, and you play the next number next to a card on the table.\nPut the Joker on any open spot you like: whoever holds the real card for that spot must play it right away, and the player after them is skipped!\nAfter A comes K, and after K comes A (wrap-around). If you hold the next card in the same direction, you can keep playing (chain play).\nRabbit is honest, Wolf has a poker face and is good at blocking, and Tonton is chatty and leaks hints (some are lies).\nChoose Normal Rules on the title screen to play plain Sevens with 52 cards (no Joker, no wrap-around, no chain play).\nMusic: Maou-Damashii",
     "controls": {
       "pc": [
         { "key": "Click", "action": "Play a glowing card (a card you can play now)" },
@@ -1801,6 +1801,37 @@ window.KUMATA_GAMES_EN = {
         { "key": "Swipe empty space", "action": "Rotate the cube" },
         { "key": "Pinch", "action": "Zoom" },
         { "key": "Portrait or landscape", "action": "Both work" }
+      ]
+    }
+  },
+  "KumataSensou": {
+    "title": "Kumata's War!",
+    "tagline": "Decide first, then spin! 4-player card game War over 13 battles",
+    "description": "Play the card game War with Kumata, Rabbit, Wolf and Tonton (Pig). Each battle everyone plays one of their 13 cards, and the highest number takes all the cards on the table. Whoever has won the most cards after 13 battles wins!\nIf the top cards tie, it's war! The cards stay on the table and the winner of the next battle takes them all.\nThere are 4 special rules: +2, ×2, −2 and Reverse, each usable once. After playing a card, secretly decide whether to use one, then everyone reveals. Only the players who use one spin the roulette to see which effect they get!\nReverse means the lowest number wins. If an even number of players use Reverse, they cancel out.\nChoose Normal Rules on the title screen to play plain War with no special rules.\nRabbit is honest, Wolf has a poker face and is good at math, and Tonton is chatty (some of it is lies).\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click",
+          "action": "Choose the card to play"
+        },
+        {
+          "key": "Use! (Spin)",
+          "action": "Use a special rule and spin the roulette / Don't use"
+        },
+        {
+          "key": "Rules",
+          "action": "How to play and special rules"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Choose cards and buttons"
+        },
+        {
+          "key": "Portrait or landscape",
+          "action": "Both work"
+        }
       ]
     }
   }
