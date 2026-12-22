@@ -1970,6 +1970,7 @@ window.KUMATA_GAMES = [
     icon: "KumataSensou_icon_t.png",
     webgl: "https://kumatas.github.io/kumataworld-games/KumataSensou/webgl/index.html",   // 1GB の 上限の ため kumataworld-games に おいてある
     apk: APK_RELEASE + "KumataSensou.apk",
+    youtube: "https://youtube.com/shorts/dRILPLBTxVs",
     seo: {
       title: "ルーレットで効果が決まる4人トランプ戦争「クマタの戦争！」 無料カードゲーム",
       description: "クマタとウサギ・オオカミ・トントン(ブタ)の4人で遊ぶトランプの「戦争」。13回戦で一番大きい数字を出した人が場のカードをもらう。+2・×2・−2・反転の4つの特殊ルールは、こっそり使うか決めてからルーレットで効果が決まる。同点なら戦争でカードが次の勝負へ持ちこし。特殊ルールなしの通常ルールも選べます。PC・スマホのブラウザで無料で遊べます。",
