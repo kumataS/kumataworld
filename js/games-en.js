@@ -1881,5 +1881,42 @@ window.KUMATA_GAMES_EN = {
         }
       ]
     }
+  },
+  "KumataGomi2D": {
+    "title": "Kumata's Garbage Truck 2D",
+    "tagline": "Which way is fastest? Plan your route while watching the whole town",
+    "description": "Drive Kumata's garbage truck, collect every bag of garbage in town and get back to the depot! Your time decides your rank (S to D).\nThe 2D version shows the whole town from above, so the key is planning the fastest route.\nStop next to the garbage and Kumata hops out to pick it up (2 seconds each).\nHouses with a lit window might put out garbage later. Keep an eye on them!\nAt red lights, brake by yourself. Running a red light or crashing into a car brings the police: +10 seconds.\nStop and press ↓ again to back up, and use the U-turn button to turn around.\n6 stages, from a quiet village to a busy city. There is also a 3D version, Kumata's Garbage Truck.\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "↑ / W", "action": "Accelerate" },
+        { "key": "↓ / S / Space", "action": "Brake (press again after stopping to back up)" },
+        { "key": "← → / A / D", "action": "Choose which way to turn at the next crossing" },
+        { "key": "U", "action": "U-turn (while stopped)" },
+        { "key": "Esc", "action": "Back to title" }
+      ],
+      "touch": [
+        { "key": "On-screen buttons", "action": "Left, right, brake, accelerate, U-turn" },
+        { "key": "Portrait or landscape", "action": "Both work" }
+      ]
+    }
+  },
+  "KumataGomi": {
+    "title": "Kumata's Garbage Truck",
+    "tagline": "Drive through a 3D town and collect the garbage! Run a red light and the police come",
+    "description": "Drive Kumata's garbage truck through 3D villages and towns, collect all the garbage and get back to the depot! Your time decides your rank (S to D).\nStop next to the garbage and Kumata hops out to carry it (2 seconds each).\nHouses with a lit window might put out garbage later. Check the map in the top right as you go.\nAt red lights, brake by yourself. Running a red light or crashing into a car brings the police: +10 seconds.\nStop and press ↓ again to back up, and use the U-turn button to turn around. The camera switches between the truck and the whole town.\n6 stages, from a quiet village to a busy city. There is also a 2D version where you plan routes while watching the whole town.\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "↑ / W", "action": "Accelerate" },
+        { "key": "↓ / S / Space", "action": "Brake (press again after stopping to back up)" },
+        { "key": "← → / A / D", "action": "Choose which way to turn at the next crossing" },
+        { "key": "U", "action": "U-turn (while stopped)" },
+        { "key": "Z", "action": "Switch camera (truck / whole town)" },
+        { "key": "Esc", "action": "Back to title" }
+      ],
+      "touch": [
+        { "key": "On-screen buttons", "action": "Left, right, brake, accelerate, U-turn" },
+        { "key": "Portrait or landscape", "action": "Both work" }
+      ]
+    }
   }
 };
