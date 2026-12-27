@@ -1834,5 +1834,21 @@ window.KUMATA_GAMES_EN = {
         }
       ]
     }
+  },
+  "KumataBlackjack": {
+    "title": "Kumata's Blackjack",
+    "tagline": "Aim for 21 with abilities and memory! First of 4 players to 5 wins",
+    "description": "Play blackjack with Kumata, Rabbit, Wolf and Tonton (Pig). From your first 2 cards, choose \"Hit\" or \"Stand\". The highest total without going over 21 wins, and the first to 5 wins is the champion!\nA counts as 1 or 11, J/Q/K count as 10. Up to 3 cards. On a tie, fewer cards wins (a 2-card 21, Blackjack, is the strongest).\nOther players' cards stay secret until the showdown. Check the used cards on screen and read what is left!\nEach round one player gets an ability, shown to everyone: Redraw (swap 1 card), Bust Rescue (the card that went over goes to the bottom of the deck) and Safe Stop (no draw if it would go over).\nChoose Normal Rules on the title screen to play plain blackjack with no abilities.\nRabbit is honest and shows it on her face, Wolf has a poker face and counts cards, and Tonton is chatty (some of it is lies).\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        { "key": "Click", "action": "Choose Hit / Stand" },
+        { "key": "Redraw", "action": "With the ability, choose the card to swap" },
+        { "key": "Rules", "action": "How to play and abilities" }
+      ],
+      "touch": [
+        { "key": "Tap", "action": "Choose buttons" },
+        { "key": "Portrait or landscape", "action": "Both work" }
+      ]
+    }
   }
 };
