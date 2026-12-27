@@ -1850,5 +1850,36 @@ window.KUMATA_GAMES_EN = {
         { "key": "Portrait or landscape", "action": "Both work" }
       ]
     }
+  },
+  "KumataBabanuki": {
+    "title": "Kumata's Old Maid",
+    "tagline": "K, Q, J effects and Joker Detect! Old Maid for 4 players",
+    "description": "Play Old Maid with Kumata, Rabbit, Wolf and Tonton (Pig)! Discard pairs of the same number; whoever is left holding the Joker loses. Play 3 rounds: 1st place 3 points, 2nd 2, 3rd 1.\nSpecial rules: discarding a pair of face cards triggers an effect! K = draw again, Q = reverse the order, J = skip the next player.\nThe special ability Joker Detect can be used once per round and shows who holds the Joker right now.\nTap a card once to touch it and watch your opponent's face... then tap again to draw it.\nChoose Normal Rules on the title screen to play plain Old Maid.\nRabbit is honest and it shows on her face, Wolf has a poker face, and Tonton is chatty (some of it is lies).\nMusic: Maou-Damashii",
+    "controls": {
+      "pc": [
+        {
+          "key": "Click",
+          "action": "Touch an opponent's card, click again to draw it"
+        },
+        {
+          "key": "Joker Detect",
+          "action": "Once per round, see who holds the Joker"
+        },
+        {
+          "key": "Rules",
+          "action": "How to play and special rules"
+        }
+      ],
+      "touch": [
+        {
+          "key": "Tap",
+          "action": "Choose cards and buttons"
+        },
+        {
+          "key": "Portrait or landscape",
+          "action": "Both work"
+        }
+      ]
+    }
   }
 };
