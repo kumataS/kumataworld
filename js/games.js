@@ -2151,6 +2151,7 @@ window.KUMATA_GAMES = [
     title: "Knock MiniCar Racers",
     icon: "KeshigomuRace_icon_t.png",
     webgl: "https://kumatas.github.io/kumataworld-games2/KeshigomuRace/webgl/index.html",   // 1GB の 上限の ため kumataworld-games2 に おいてある
+    apk: APK_RELEASE + "KeshigomuRace.apk",
     seo: {
       title: "ノック式ペンのバネで車を弾く机の上のレースゲーム「Knock MiniCar Racers」 無料3D物理ゲーム",
       description: "教室の机をつないだコースを、おもちゃのミニカーで走るターン制の3Dレースゲーム。車のうしろのノック式ペンを引っぱってはなすとバネの力で発射。ゴールのわくの中で止まったらゴール、机から落ちたらやりなおし。下敷き・段ボール・こぼれた水で滑り方が変わる。ジャンプ台、定規の細い橋、先生の三角定規の穴などの仕掛けがある全15ステージ。CPU3台とのレースと、何回でゴールできるかのランキング付きひとりでチャレンジ。PC・スマホのブラウザで無料で遊べます。",
