@@ -2075,6 +2075,7 @@ window.KUMATA_GAMES = [
     title: "クマタのゴミ収集車2D",
     icon: "KumataGomi2D_icon_t.png",
     webgl: "https://kumatas.github.io/kumataworld-games2/KumataGomi2D/webgl/index.html",   // 1GB の 上限の ため kumataworld-games2 に おいてある
+    apk: APK_RELEASE + "KumataGomi2D.apk",
     seo: {
       title: "回収ルートを考えるゴミ収集車ゲーム「クマタのゴミ収集車2D」 無料ブラウザゲーム",
       description: "村や町の全体を上から見ながら、ゴミ収集車でゴミをぜんぶ集めて清掃センターにもどるルート考えゲーム。窓に明かりがついた家は、あとからゴミを出すかも。赤信号は自分で止まり、信号無視や衝突はパトカーで+10秒。タイムでランクS〜Dが決まる全6ステージ。PC・スマホのブラウザで無料で遊べます。",
@@ -2111,8 +2112,8 @@ window.KUMATA_GAMES = [
     id: "KumataGomi",
     title: "クマタのゴミ収集車3D",
     icon: "KumataGomi_icon_t.png",
-    webgl: "https://kumatas.github.io/kumataworld-games2/KumataGomi/webgl/index.html",
-    apk: APK_RELEASE + "KumataGomi.apk",   // 1GB の 上限の ため kumataworld-games2 に おいてある
+    webgl: "https://kumatas.github.io/kumataworld-games2/KumataGomi/webgl/index.html",   // 1GB の 上限の ため kumataworld-games2 に おいてある
+    apk: APK_RELEASE + "KumataGomi.apk",
     seo: {
       title: "3Dの町を走ってゴミを集める運転ゲーム「クマタのゴミ収集車3D」 無料ブラウザゲーム",
       description: "3Dの村や町をゴミ収集車で走って、ゴミをぜんぶ集めて清掃センターにもどる運転ゲーム。ゴミの横で止まるとクマタが回収。あとからゴミを出す家は窓の明かりがヒント。赤信号は自分で止まり、信号無視や衝突はパトカーで+10秒。タイムでランクS〜Dが決まる全6ステージ。PC・スマホのブラウザで無料で遊べます。",
