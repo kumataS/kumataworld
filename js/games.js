@@ -2006,6 +2006,7 @@ window.KUMATA_GAMES = [
     icon: "KumataBlackjack_icon_t.png",
     webgl: "https://kumatas.github.io/kumataworld-games2/KumataBlackjack/webgl/index.html",   // 1GB の 上限の ため kumataworld-games2 に おいてある
     apk: APK_RELEASE + "KumataBlackjack.apk",
+    youtube: "https://youtube.com/shorts/VB65DDE-itU",
     seo: {
       title: "能力と記憶で21をねらう4人ブラックジャック「クマタのブラックジャック」 無料トランプゲーム",
       description: "クマタとウサギ・オオカミ・トントン(ブタ)の4人で遊ぶブラックジャック。もう1枚引くか、これで勝負するか。21を超えずに一番大きい人が勝ち、先に5勝で優勝。相手のカードは勝負まで秘密で、使用済みカードから残りを読む。毎回だれか1人に引き直し・バースト救済・安全停止の能力が当たる。能力なしの通常ルールも選べます。PC・スマホのブラウザで無料で遊べます。",
