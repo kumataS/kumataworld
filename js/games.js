@@ -2042,6 +2042,7 @@ window.KUMATA_GAMES = [
     icon: "KumataBabanuki_icon_t.png",
     webgl: "https://kumatas.github.io/kumataworld-games2/KumataBabanuki/webgl/index.html",   // 1GB の 上限の ため kumataworld-games2 に おいてある
     apk: APK_RELEASE + "KumataBabanuki.apk",
+    youtube: "https://youtube.com/shorts/CLU9oRA_Ic8",
     seo: {
       title: "絵札の効果とジョーカー探知の4人ババ抜き「クマタのババヌキ」 無料トランプゲーム",
       description: "クマタとウサギ・オオカミ・トントン(ブタ)の4人で遊ぶババ抜き。そろったペアを捨てて、最後までジョーカーを持っていた人が負け。特別ルールではKのペアでもう一度引く、Qで逆回り、Jで次の人をスキップ。1回だけ使える「ジョーカー探知」でジョーカーの持ち主がわかる。特別ルールなしの通常ルールも選べます。PC・スマホのブラウザで無料で遊べます。",
