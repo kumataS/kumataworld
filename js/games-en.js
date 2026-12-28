@@ -1920,9 +1920,9 @@ window.KUMATA_GAMES_EN = {
     }
   },
   "KeshigomuRace": {
-    "title": "Supercar Eraser Race",
+    "title": "Knock MiniCar Racers",
     "tagline": "Flick your car with a click-pen spring and race across the classroom desks!",
-    "description": "A turn-based race with toy supercars on a course made of classroom desks! Pull back the click pen behind your car and let go: the spring launches the car.\nTake turns flicking once each and pass the flag desks (checkpoints) in order. Your car finishes only when it STOPS inside the goal frame; overshoot and fall, and it doesn't count.\nFall off a desk and you restart from the start. On long courses, restart flags let you start again from there once you have passed them.\nEach surface slides differently: pencil boards and clear files are slippery, cardboard is rough, rubber mats stop you fast, and spilled water is super slippery.\nJump the gaps between desks from ramps, cross a bridge made of a single ruler, and fly through the hole of the teacher's giant triangle ruler. 15 stages.\nRace against 3 CPU cars (knocking them off is allowed!), or try Solo Challenge to reach the goal in as few shots as possible, with a ranking.\nMusic: Maou-Damashii",
+    "description": "A turn-based race with toy mini cars on a course made of classroom desks! Pull back the click pen behind your car and let go: the spring launches the car.\nTake turns flicking once each and pass the flag desks (checkpoints) in order. Your car finishes only when it STOPS inside the goal frame; overshoot and fall, and it doesn't count.\nFall off a desk and you restart from the start. On long courses, restart flags let you start again from there once you have passed them.\nEach surface slides differently: pencil boards and clear files are slippery, cardboard is rough, rubber mats stop you fast, and spilled water is super slippery.\nJump the gaps between desks from ramps, cross a bridge made of a single ruler, and fly through the hole of the teacher's giant triangle ruler. 15 stages.\nRace against 3 CPU cars (knocking them off is allowed!), or try Solo Challenge to reach the goal in as few shots as possible, with a ranking.\nMusic: Maou-Damashii",
     "controls": {
       "pc": [
         { "key": "Left-drag, then release", "action": "Pull the pen and launch (pull farther for more power)" },
