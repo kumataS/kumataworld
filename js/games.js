@@ -2078,6 +2078,7 @@ window.KUMATA_GAMES = [
     icon: "KumataGomi2D_icon_t.png",
     webgl: "https://kumatas.github.io/kumataworld-games2/KumataGomi2D/webgl/index.html",   // 1GB の 上限の ため kumataworld-games2 に おいてある
     apk: APK_RELEASE + "KumataGomi2D.apk",
+    youtube: "https://youtube.com/shorts/5lEzXGMuy2k",
     seo: {
       title: "回収ルートを考えるゴミ収集車ゲーム「クマタのゴミ収集車2D」 無料ブラウザゲーム",
       description: "村や町の全体を上から見ながら、ゴミ収集車でゴミをぜんぶ集めて清掃センターにもどるルート考えゲーム。窓に明かりがついた家は、あとからゴミを出すかも。赤信号は自分で止まり、信号無視や衝突はパトカーで+10秒。タイムでランクS〜Dが決まる全6ステージ。PC・スマホのブラウザで無料で遊べます。",
